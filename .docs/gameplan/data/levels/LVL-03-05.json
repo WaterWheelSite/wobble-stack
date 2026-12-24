@@ -1,0 +1,223 @@
+{
+  "schema_version": "wobble-level/1",
+  "id": "LVL-03-05",
+  "chapter": "CH-03",
+  "walker": "WALKER-GRANDPA",
+  "walker_secondary": "WALKER-RUMBLE",
+  "name": "The Bridge of Backs",
+  "type": "Spectacle",
+  "tier": "Hard",
+  "relief": false,
+  "teaching": "Balance a bridge between two Walkers: ring one chime, empty one valve, move the platform weight and keep the shared deck centered.",
+  "story_beats": [
+    "STB-018"
+  ],
+  "music": "MUS-004",
+  "estimated_time_s": 270,
+  "deck": {
+    "length_steps": 16.0,
+    "pivot_step": 8.0,
+    "t_safe_st": 6.0,
+    "fail_enabled": true
+  },
+  "fixed_torque_st": 0.0,
+  "homes": [
+    {
+      "id": "HOME-L0305-1",
+      "name": "Bridge Market Row",
+      "x_step": 8.0,
+      "width_steps": 2.0
+    }
+  ],
+  "objects": [
+    {
+      "id": "OBJ-L0305-DROWSE1",
+      "kind": "drowse_node",
+      "name": "Drowse Node Right",
+      "mass_st": 4.0,
+      "width_steps": 1.0,
+      "start_x_step": 12.0,
+      "start_stack_height": 1,
+      "stackable": false,
+      "movable": true,
+      "note": ""
+    },
+    {
+      "id": "OBJ-L0305-DROWSE2",
+      "kind": "drowse_node",
+      "name": "Drowse Node Left",
+      "mass_st": 3.0,
+      "width_steps": 1.0,
+      "start_x_step": 3.0,
+      "start_stack_height": 1,
+      "stackable": false,
+      "movable": true,
+      "note": ""
+    },
+    {
+      "id": "OBJ-L0305-CRATE1",
+      "kind": "standard_crate",
+      "name": "Standard Crate",
+      "mass_st": 2.0,
+      "width_steps": 1.0,
+      "start_x_step": 14.0,
+      "start_stack_height": 1,
+      "stackable": true,
+      "movable": true,
+      "note": ""
+    },
+    {
+      "id": "OBJ-L0305-COUNTER",
+      "kind": "counterweight_block",
+      "name": "Counterweight Block",
+      "mass_st": 4.0,
+      "width_steps": 1.0,
+      "start_x_step": 1.0,
+      "start_stack_height": 1,
+      "stackable": true,
+      "movable": true,
+      "note": ""
+    },
+    {
+      "id": "OBJ-L0305-BALE1",
+      "kind": "straw_bale",
+      "name": "Straw Bale",
+      "mass_st": 0.5,
+      "width_steps": 1.0,
+      "start_x_step": 15.0,
+      "start_stack_height": 1,
+      "stackable": true,
+      "movable": true,
+      "note": ""
+    }
+  ],
+  "tools": {
+    "ropes": [],
+    "springs": [],
+    "platform": {
+      "id": "PLATFORM-L0305-1",
+      "start_x_step": 10.0,
+      "rail_min_step": 8.0,
+      "rail_max_step": 10.0,
+      "mass_st": 2.0,
+      "platform_x_step": 8.0
+    },
+    "valves": [
+      {
+        "id": "VALVE-L0305-1",
+        "x_step": 13.0,
+        "required": true
+      }
+    ],
+    "chimes": [
+      {
+        "id": "CHIME-L0305-1",
+        "x_step": 5.0,
+        "reach_height_step": 2.0,
+        "required": true,
+        "drowse_remove_radius_steps": 3.0
+      }
+    ],
+    "beacon": {
+      "x_step": 15.0
+    },
+    "rope_length_steps": 4.0,
+    "spring_cooldown_ms": 4000,
+    "chime_reach_step": 2.0
+  },
+  "pins": [
+    {
+      "id": "PIN-LVL-03-05-1",
+      "x_step": 1.5,
+      "height_step": 0.0
+    },
+    {
+      "id": "PIN-LVL-03-05-2",
+      "x_step": 11.0,
+      "height_step": 2.0
+    },
+    {
+      "id": "PIN-LVL-03-05-3",
+      "x_step": 7.0,
+      "height_step": 0.0
+    }
+  ],
+  "events": [
+    {
+      "id": "EVT-L0305-SWAYA",
+      "kind": "step",
+      "at_ms": 10000,
+      "repeat_ms": 17000,
+      "warning_ms": 2000,
+      "impulse_st": 4.0,
+      "duration_ms": 800,
+      "label": "The bridge sways right"
+    },
+    {
+      "id": "EVT-L0305-SWAYB",
+      "kind": "step",
+      "at_ms": 17000,
+      "repeat_ms": 17000,
+      "warning_ms": 2000,
+      "impulse_st": -4.0,
+      "duration_ms": 800,
+      "label": "The bridge sways left"
+    },
+    {
+      "id": "EVT-L0305-SWAYC",
+      "kind": "step",
+      "at_ms": 24000,
+      "repeat_ms": 17000,
+      "warning_ms": 2000,
+      "impulse_st": 3.0,
+      "duration_ms": 800,
+      "label": "Rumble leans in"
+    }
+  ],
+  "goals": {
+    "beacon": true,
+    "chimes": [
+      "CHIME-L0305-1"
+    ],
+    "valves": [
+      "VALVE-L0305-1"
+    ],
+    "clear_all_drowse": true
+  },
+  "solution": {
+    "steps": [
+      "Pick up Counterweight Block at 1.0, carry it to 5.0 and place it.",
+      "Pick up Straw Bale at 15.0, carry it to 5.0 and stack it on the Counterweight Block; hop up and Interact to ring Chime 1. The chime dissolves Drowse Node Left at 3.0 (2.0 steps away). Pick the bale off the top.",
+      "Pick up Standard Crate at 14.0, carry it to 11.0 and place it; stack the bale on the crate at 11.0, hop up, collect Pin 2 at height 2.0 and pick the bale off.",
+      "Place the bale at 7.5; carry the Counterweight Block from 5.0 to 6.5.",
+      "Pick up Drowse Node Right at 12.0, carry it to Valve 1 at 13.0 and Interact to open the valve and remove the node.",
+      "Stand on the Movable Platform at 10.0, hold Grab + left, and ride it to 8.0.",
+      "Collect Pin 1 at 1.5 and Pin 3 at 7.0; walk to the Beacon at 15.0 and Interact.",
+      "Hold centered and safe for 2.0 s while the bridge sways."
+    ],
+    "placements": [
+      {
+        "object_id": "OBJ-L0305-CRATE1",
+        "x_step": 11.0
+      },
+      {
+        "object_id": "OBJ-L0305-COUNTER",
+        "x_step": 6.5
+      },
+      {
+        "object_id": "OBJ-L0305-BALE1",
+        "x_step": 7.5
+      }
+    ],
+    "removed_object_ids": [
+      "OBJ-L0305-DROWSE1",
+      "OBJ-L0305-DROWSE2"
+    ],
+    "pins_collected": 3,
+    "expected_torque_st": -0.25,
+    "expected_peak_torque_st": 4.25,
+    "expected_stars": 3,
+    "spring_damps_all_events": false,
+    "platform_x_step": 8.0
+  }
+}

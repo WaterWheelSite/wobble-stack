@@ -1,0 +1,211 @@
+{
+  "schema_version": "wobble-level/1",
+  "id": "LVL-04-02",
+  "chapter": "CH-04",
+  "walker": "WALKER-ELDER",
+  "name": "The Memory Orchard",
+  "type": "Standard",
+  "tier": "Medium",
+  "relief": false,
+  "teaching": "Elder's slow long steps hit harder: arm the Spring Pad first, empty the Drowse valve and center the orchard load.",
+  "story_beats": [
+    "STB-022"
+  ],
+  "music": "MUS-005",
+  "estimated_time_s": 210,
+  "deck": {
+    "length_steps": 12.0,
+    "pivot_step": 6.0,
+    "t_safe_st": 4.0,
+    "fail_enabled": true
+  },
+  "fixed_torque_st": -1.5,
+  "homes": [
+    {
+      "id": "HOME-L0402-1",
+      "name": "The Memory Orchard",
+      "x_step": 8.5,
+      "width_steps": 2.0
+    }
+  ],
+  "objects": [
+    {
+      "id": "OBJ-L0402-DROWSE1",
+      "kind": "drowse_node",
+      "name": "Drowse Node",
+      "mass_st": 4.0,
+      "width_steps": 1.0,
+      "start_x_step": 9.0,
+      "start_stack_height": 1,
+      "stackable": false,
+      "movable": true,
+      "note": ""
+    },
+    {
+      "id": "OBJ-L0402-COUNTER",
+      "kind": "counterweight_block",
+      "name": "Counterweight Block",
+      "mass_st": 4.0,
+      "width_steps": 1.0,
+      "start_x_step": 2.0,
+      "start_stack_height": 1,
+      "stackable": true,
+      "movable": true,
+      "note": ""
+    },
+    {
+      "id": "OBJ-L0402-CRATE1",
+      "kind": "standard_crate",
+      "name": "Standard Crate",
+      "mass_st": 2.0,
+      "width_steps": 1.0,
+      "start_x_step": 10.0,
+      "start_stack_height": 1,
+      "stackable": true,
+      "movable": true,
+      "note": ""
+    },
+    {
+      "id": "OBJ-L0402-BALE1",
+      "kind": "straw_bale",
+      "name": "Straw Bale",
+      "mass_st": 0.5,
+      "width_steps": 1.0,
+      "start_x_step": 1.0,
+      "start_stack_height": 1,
+      "stackable": true,
+      "movable": true,
+      "note": ""
+    },
+    {
+      "id": "OBJ-L0402-SPRING",
+      "kind": "spring_pad",
+      "name": "Spring Pad",
+      "mass_st": 1.0,
+      "width_steps": 1.0,
+      "start_x_step": 3.0,
+      "start_stack_height": 1,
+      "stackable": false,
+      "movable": true,
+      "note": ""
+    }
+  ],
+  "tools": {
+    "ropes": [],
+    "springs": [
+      {
+        "id": "SPRING-L0402-1",
+        "object_id": "OBJ-L0402-SPRING",
+        "socket_x_steps": 8.0
+      }
+    ],
+    "platform": null,
+    "valves": [
+      {
+        "id": "VALVE-L0402-1",
+        "x_step": 10.0,
+        "required": true
+      }
+    ],
+    "chimes": [],
+    "beacon": {
+      "x_step": 11.0
+    },
+    "rope_length_steps": 4.0,
+    "spring_cooldown_ms": 4000,
+    "chime_reach_step": 2.0
+  },
+  "pins": [
+    {
+      "id": "PIN-LVL-04-02-1",
+      "x_step": 1.5,
+      "height_step": 0.0
+    },
+    {
+      "id": "PIN-LVL-04-02-2",
+      "x_step": 5.5,
+      "height_step": 2.0
+    },
+    {
+      "id": "PIN-LVL-04-02-3",
+      "x_step": 3.5,
+      "height_step": 0.0
+    }
+  ],
+  "events": [
+    {
+      "id": "EVT-L0402-LONGSTEP1",
+      "kind": "long_step",
+      "at_ms": 11000,
+      "repeat_ms": 21000,
+      "warning_ms": 2000,
+      "impulse_st": 4.0,
+      "duration_ms": 900,
+      "label": "Elder's long step"
+    },
+    {
+      "id": "EVT-L0402-LONGSTEP2",
+      "kind": "long_step",
+      "at_ms": 18000,
+      "repeat_ms": 21000,
+      "warning_ms": 2000,
+      "impulse_st": -3.2,
+      "duration_ms": 900,
+      "label": "Elder's counter-step"
+    },
+    {
+      "id": "EVT-L0402-GUST",
+      "kind": "gust",
+      "at_ms": 25000,
+      "repeat_ms": 21000,
+      "warning_ms": 1500,
+      "impulse_st": -2.0,
+      "duration_ms": 600,
+      "label": "Orchard gust"
+    }
+  ],
+  "goals": {
+    "beacon": true,
+    "chimes": [],
+    "valves": [
+      "VALVE-L0402-1"
+    ],
+    "clear_all_drowse": true
+  },
+  "solution": {
+    "steps": [
+      "Place the Spring Pad from 3.0 on the Spring Socket at 8.0 before the first long step so the +4.0 st\u00b7sp long step is damped.",
+      "Collect Pin 1 at 1.5 and Pin 3 at 3.5.",
+      "Pick up the Counterweight Block at 2.0, carry it to 5.5 and place it; carry the Straw Bale from 1.0 to 5.5 and stack it on the block; hop up, collect Pin 2 at height 2.0, and pick the bale off the top.",
+      "Place the bale at 5.0; pick up the Standard Crate at 10.0, carry it to 7.5 and place it.",
+      "Pick up the Drowse Node at 9.0, carry it to Valve 1 at 10.0 and Interact to remove it.",
+      "Walk to the Beacon at 11.0 and Interact; hold centered and safe through the next long-step cycle."
+    ],
+    "placements": [
+      {
+        "object_id": "OBJ-L0402-COUNTER",
+        "x_step": 5.5
+      },
+      {
+        "object_id": "OBJ-L0402-CRATE1",
+        "x_step": 7.5
+      },
+      {
+        "object_id": "OBJ-L0402-BALE1",
+        "x_step": 5.0
+      },
+      {
+        "object_id": "OBJ-L0402-SPRING",
+        "x_step": 8.0
+      }
+    ],
+    "removed_object_ids": [
+      "OBJ-L0402-DROWSE1"
+    ],
+    "pins_collected": 3,
+    "expected_torque_st": 1.0,
+    "expected_peak_torque_st": 3.6,
+    "expected_stars": 3,
+    "spring_damps_all_events": true
+  }
+}

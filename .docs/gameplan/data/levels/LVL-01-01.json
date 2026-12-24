@@ -1,0 +1,141 @@
+{
+  "schema_version": "wobble-level/1",
+  "id": "LVL-01-01",
+  "chapter": "CH-01",
+  "walker": "WALKER-GRANDPA",
+  "name": "One Wobbly Step",
+  "type": "Tutorial",
+  "tier": "Tutorial",
+  "relief": false,
+  "teaching": "Move, grab/place, read the Tilt Dial and ring the Beacon; no Tip-Out is possible.",
+  "story_beats": [
+    "STB-002",
+    "STB-003"
+  ],
+  "music": "MUS-002",
+  "estimated_time_s": 90,
+  "deck": {
+    "length_steps": 10.0,
+    "pivot_step": 5.0,
+    "t_safe_st": 5.0,
+    "fail_enabled": false
+  },
+  "fixed_torque_st": 1.5,
+  "homes": [
+    {
+      "id": "HOME-L0101-1",
+      "name": "Tumble's Lantern House",
+      "x_step": 4.5,
+      "width_steps": 1.5
+    }
+  ],
+  "objects": [
+    {
+      "id": "OBJ-L0101-BALE1",
+      "kind": "straw_bale",
+      "name": "Straw Bale",
+      "mass_st": 0.5,
+      "width_steps": 1.0,
+      "start_x_step": 1.0,
+      "start_stack_height": 1,
+      "stackable": true,
+      "movable": true,
+      "note": ""
+    },
+    {
+      "id": "OBJ-L0101-CRATE1",
+      "kind": "standard_crate",
+      "name": "Standard Crate",
+      "mass_st": 2.0,
+      "width_steps": 1.0,
+      "start_x_step": 2.0,
+      "start_stack_height": 1,
+      "stackable": true,
+      "movable": true,
+      "note": ""
+    }
+  ],
+  "tools": {
+    "ropes": [],
+    "springs": [],
+    "platform": null,
+    "valves": [],
+    "chimes": [],
+    "beacon": {
+      "x_step": 9.0
+    },
+    "rope_length_steps": 4.0,
+    "spring_cooldown_ms": 4000,
+    "chime_reach_step": 2.0
+  },
+  "pins": [
+    {
+      "id": "PIN-LVL-01-01-1",
+      "x_step": 7.5,
+      "height_step": 0.0
+    },
+    {
+      "id": "PIN-LVL-01-01-2",
+      "x_step": 8.5,
+      "height_step": 0.0
+    },
+    {
+      "id": "PIN-LVL-01-01-3",
+      "x_step": 3.0,
+      "height_step": 2.0
+    }
+  ],
+  "events": [
+    {
+      "id": "EVT-L0101-STEP-A",
+      "kind": "step",
+      "at_ms": 6000,
+      "repeat_ms": 6000,
+      "warning_ms": 1500,
+      "impulse_st": 1.0,
+      "duration_ms": 500,
+      "label": "Grandpa's gentle step"
+    },
+    {
+      "id": "EVT-L0101-STEP-B",
+      "kind": "step",
+      "at_ms": 9000,
+      "repeat_ms": 6000,
+      "warning_ms": 1500,
+      "impulse_st": -1.0,
+      "duration_ms": 500,
+      "label": "Grandpa's gentle step"
+    }
+  ],
+  "goals": {
+    "beacon": true,
+    "chimes": [],
+    "valves": [],
+    "clear_all_drowse": false
+  },
+  "solution": {
+    "steps": [
+      "Pick up Straw Bale at 1.0, place it at 3.0.",
+      "Pick up Standard Crate at 2.0 and stack it on the bale at 3.0 (height 2); hop up and collect Pin 3 at height 2.0.",
+      "Pick the crate off the top and place it at 3.5; pick up the bale and place it at 7.5.",
+      "Collect Pins 1 and 2 at 7.5 and 8.5; walk to the Beacon at 9.0 and Interact.",
+      "Keep the needle in the green and centered gold for the 2.0 s hold as the gentle steps pass."
+    ],
+    "placements": [
+      {
+        "object_id": "OBJ-L0101-BALE1",
+        "x_step": 7.5
+      },
+      {
+        "object_id": "OBJ-L0101-CRATE1",
+        "x_step": 3.5
+      }
+    ],
+    "removed_object_ids": [],
+    "pins_collected": 3,
+    "expected_torque_st": -0.25,
+    "expected_peak_torque_st": 1.25,
+    "expected_stars": 3,
+    "spring_damps_all_events": false
+  }
+}

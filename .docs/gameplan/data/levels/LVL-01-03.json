@@ -1,0 +1,183 @@
+{
+  "schema_version": "wobble-level/1",
+  "id": "LVL-01-03",
+  "chapter": "CH-01",
+  "walker": "WALKER-GRANDPA",
+  "name": "Step by Step",
+  "type": "Standard",
+  "tier": "Easy",
+  "relief": false,
+  "teaching": "Stack up to 2 high to reach a high Hearth Pin, then spread the weights near the middle.",
+  "story_beats": [
+    "STB-004"
+  ],
+  "music": "MUS-002",
+  "estimated_time_s": 150,
+  "deck": {
+    "length_steps": 12.0,
+    "pivot_step": 6.0,
+    "t_safe_st": 5.0,
+    "fail_enabled": true
+  },
+  "fixed_torque_st": -1.0,
+  "homes": [
+    {
+      "id": "HOME-L0103-1",
+      "name": "The High Cupboard",
+      "x_step": 9.5,
+      "width_steps": 1.5
+    }
+  ],
+  "objects": [
+    {
+      "id": "OBJ-L0103-BALEA",
+      "kind": "straw_bale",
+      "name": "Straw Bale A",
+      "mass_st": 0.5,
+      "width_steps": 1.0,
+      "start_x_step": 9.0,
+      "start_stack_height": 1,
+      "stackable": true,
+      "movable": true,
+      "note": ""
+    },
+    {
+      "id": "OBJ-L0103-CRATEA",
+      "kind": "standard_crate",
+      "name": "Standard Crate A",
+      "mass_st": 2.0,
+      "width_steps": 1.0,
+      "start_x_step": 10.0,
+      "start_stack_height": 1,
+      "stackable": true,
+      "movable": true,
+      "note": ""
+    },
+    {
+      "id": "OBJ-L0103-CRATEB",
+      "kind": "standard_crate",
+      "name": "Standard Crate B",
+      "mass_st": 2.0,
+      "width_steps": 1.0,
+      "start_x_step": 2.0,
+      "start_stack_height": 1,
+      "stackable": true,
+      "movable": true,
+      "note": ""
+    },
+    {
+      "id": "OBJ-L0103-BALEB",
+      "kind": "straw_bale",
+      "name": "Straw Bale B",
+      "mass_st": 0.5,
+      "width_steps": 1.0,
+      "start_x_step": 1.0,
+      "start_stack_height": 1,
+      "stackable": true,
+      "movable": true,
+      "note": ""
+    }
+  ],
+  "tools": {
+    "ropes": [],
+    "springs": [],
+    "platform": null,
+    "valves": [],
+    "chimes": [],
+    "beacon": {
+      "x_step": 11.0
+    },
+    "rope_length_steps": 4.0,
+    "spring_cooldown_ms": 4000,
+    "chime_reach_step": 2.0
+  },
+  "pins": [
+    {
+      "id": "PIN-LVL-01-03-1",
+      "x_step": 8.5,
+      "height_step": 0.0
+    },
+    {
+      "id": "PIN-LVL-01-03-2",
+      "x_step": 9.5,
+      "height_step": 2.0
+    },
+    {
+      "id": "PIN-LVL-01-03-3",
+      "x_step": 2.5,
+      "height_step": 0.0
+    }
+  ],
+  "events": [
+    {
+      "id": "EVT-L0103-STEP-A",
+      "kind": "step",
+      "at_ms": 8000,
+      "repeat_ms": 7000,
+      "warning_ms": 1500,
+      "impulse_st": 1.2,
+      "duration_ms": 500,
+      "label": "Grandpa's step"
+    },
+    {
+      "id": "EVT-L0103-STEP-B",
+      "kind": "step",
+      "at_ms": 11500,
+      "repeat_ms": 7000,
+      "warning_ms": 1500,
+      "impulse_st": -1.2,
+      "duration_ms": 500,
+      "label": "Grandpa's step"
+    },
+    {
+      "id": "EVT-L0103-STUMBLE",
+      "kind": "stumble",
+      "at_ms": 16000,
+      "repeat_ms": 14000,
+      "warning_ms": 1800,
+      "impulse_st": 2.0,
+      "duration_ms": 800,
+      "label": "Grandpa's stumble"
+    }
+  ],
+  "goals": {
+    "beacon": true,
+    "chimes": [],
+    "valves": [],
+    "clear_all_drowse": false
+  },
+  "solution": {
+    "steps": [
+      "Pick up Straw Bale B at 1.0, carry it to 9.5 and place it. Pick up Standard Crate A at 10.0 and stack it on the bale (height 2); hop up and collect Pin 2 at height 2.0.",
+      "Walk through Pin 3 at 2.5 and Pin 1 at 8.5 as you pass.",
+      "Pick Standard Crate B at 2.0, carry it to 4.0 and place it.",
+      "Pick Standard Crate A off the stack, carry it to 7.5 and place it.",
+      "Pick Straw Bale B from 9.5, carry it to 6.5 and place it; carry Straw Bale A from 9.0 to 6.0.",
+      "Walk to the Beacon at 11.0 and Interact; keep the dial centered for 2.0 s through the next event."
+    ],
+    "placements": [
+      {
+        "object_id": "OBJ-L0103-BALEA",
+        "x_step": 6.0
+      },
+      {
+        "object_id": "OBJ-L0103-CRATEA",
+        "x_step": 7.5
+      },
+      {
+        "object_id": "OBJ-L0103-CRATEB",
+        "x_step": 4.0
+      },
+      {
+        "object_id": "OBJ-L0103-BALEB",
+        "x_step": 6.5
+      }
+    ],
+    "removed_object_ids": [],
+    "pins_collected": 3,
+    "expected_torque_st": -1.75,
+    "expected_peak_torque_st": 2.95,
+    "expected_stars": 3,
+    "spring_damps_all_events": false
+  }
+}

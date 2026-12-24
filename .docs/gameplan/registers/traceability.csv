@@ -1,0 +1,658 @@
+entity_type,entity_id,requirement_id,design_id,system_id,component_id,asset_or_data_id,test_id,status,evidence
+test,TC-INP-001,REQ-009,mechanics.md §2; screens-and-ui.md §7-8,GAME-INPUT-01,"IInputIntents, UINavigator",AST-UI-001..003,TC-INP-001,Specified — not run,test-notes.md §2
+test,TC-INP-002,REQ-009,mechanics.md §2; screens-and-ui.md §7-8,GAME-INPUT-01,"IInputIntents, UINavigator",AST-UI-001..003,TC-INP-002,Specified — not run,test-notes.md §2
+test,TC-INP-002,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-INP-002,Specified — not run,test-notes.md §2
+test,TC-INP-003,REQ-009,mechanics.md §2; screens-and-ui.md §7-8,GAME-INPUT-01,"IInputIntents, UINavigator",AST-UI-001..003,TC-INP-003,Specified — not run,test-notes.md §2
+test,TC-INP-004,REQ-009,mechanics.md §2; screens-and-ui.md §7-8,GAME-INPUT-01,"IInputIntents, UINavigator",AST-UI-001..003,TC-INP-004,Specified — not run,test-notes.md §2
+test,TC-INP-004,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-INP-004,Specified — not run,test-notes.md §2
+test,TC-SIM-001,REQ-002,mechanics.md §3.1; simulation.md §3,GAME-BALANCE-01,"TorqueCalculator, TiltDialHud",AST-UI-008; data/levels/LVL-01-01.json,TC-SIM-001,Specified — not run,test-notes.md §2
+test,TC-SIM-002,REQ-002,mechanics.md §3.1; simulation.md §3,GAME-BALANCE-01,"TorqueCalculator, TiltDialHud",AST-UI-008; data/levels/LVL-01-01.json,TC-SIM-002,Specified — not run,test-notes.md §2
+test,TC-SIM-003,REQ-002,mechanics.md §3.1; simulation.md §3,GAME-BALANCE-01,"TorqueCalculator, TiltDialHud",AST-UI-008; data/levels/LVL-01-01.json,TC-SIM-003,Specified — not run,test-notes.md §2
+test,TC-SIM-004,REQ-003,mechanics.md §4; simulation.md §2-3,GAME-BALANCE-01 / GAME-SESSION-01,"StackRules, ObjectView",AST-OBJ-001..004; data/levels/LVL-01-03.json,TC-SIM-004,Specified — not run,test-notes.md §2
+test,TC-SIM-005,REQ-004,mechanics.md §3.1; simulation.md §3.3/§6,GAME-BALANCE-01,"EventScheduler, WalkerView, TiltDialHud",SFX-GP-017..021; ANM-CH-008..042,TC-SIM-005,Specified — not run,test-notes.md §2
+test,TC-SIM-006,REQ-004,mechanics.md §3.1; simulation.md §3.3/§6,GAME-BALANCE-01,"EventScheduler, WalkerView, TiltDialHud",SFX-GP-017..021; ANM-CH-008..042,TC-SIM-006,Specified — not run,test-notes.md §2
+test,TC-SIM-006,REQ-008,mechanics.md §6-7; simulation.md §3.4,GAME-BALANCE-01,"MoodMachine, WalkerView, SCR-PRE-01",SFX-GP-027..029; ANM-CH-*,TC-SIM-006,Specified — not run,test-notes.md §2
+test,TC-SIM-007,REQ-007,mechanics.md §4; simulation.md §4,GAME-BALANCE-01,"ToolRules, ObjectView, TiltDialHud",AST-OBJ-007..012,TC-SIM-007,Specified — not run,test-notes.md §2
+test,TC-SIM-008,REQ-008,mechanics.md §6-7; simulation.md §3.4,GAME-BALANCE-01,"MoodMachine, WalkerView, SCR-PRE-01",SFX-GP-027..029; ANM-CH-*,TC-SIM-008,Specified — not run,test-notes.md §2
+test,TC-SIM-009,REQ-024,simulation.md §2-3; technical-plan.md §4,GAME-BALANCE-01,"BalanceModel, SimulationRunner",data/levels/LVL-*.json,TC-SIM-009,Specified — not run,test-notes.md §2
+test,TC-SIM-010,REQ-024,simulation.md §2-3; technical-plan.md §4,GAME-BALANCE-01,"BalanceModel, SimulationRunner",data/levels/LVL-*.json,TC-SIM-010,Specified — not run,test-notes.md §2
+test,TC-DAT-001,REQ-012,levels.md §1-5; levels.md §3,GAME-LEVEL-01 / GAME-BALANCE-01,"LevelValidator, BalanceModel",data/levels/LVL-*.json,TC-DAT-001,Specified — not run,test-notes.md §2
+test,TC-DAT-002,REQ-012,levels.md §1-5; levels.md §3,GAME-LEVEL-01 / GAME-BALANCE-01,"LevelValidator, BalanceModel",data/levels/LVL-*.json,TC-DAT-002,Specified — not run,test-notes.md §2
+test,TC-DAT-002,REQ-006,mechanics.md §3.1-3.2; levels.md §3,GAME-BALANCE-01 / GAME-PROGRESS-01,"GoalEvaluator, StarEvaluator, SCR-WIN-01",AST-UI-010; ANM-UI-040/041,TC-DAT-002,Specified — not run,test-notes.md §2
+test,TC-DAT-003,REQ-012,levels.md §1-5; levels.md §3,GAME-LEVEL-01 / GAME-BALANCE-01,"LevelValidator, BalanceModel",data/levels/LVL-*.json,TC-DAT-003,Specified — not run,test-notes.md §2
+test,TC-DAT-004,REQ-012,levels.md §1-5; levels.md §3,GAME-LEVEL-01 / GAME-BALANCE-01,"LevelValidator, BalanceModel",data/levels/LVL-*.json,TC-DAT-004,Specified — not run,test-notes.md §2
+test,TC-DAT-005,REQ-012,levels.md §1-5; levels.md §3,GAME-LEVEL-01 / GAME-BALANCE-01,"LevelValidator, BalanceModel",data/levels/LVL-*.json,TC-DAT-005,Specified — not run,test-notes.md §2
+test,TC-DAT-005,REQ-011,mechanics.md §7; levels.md §5,GAME-HINT-01 / GAME-SESSION-01,"HintService, SCR-HINT-01",data/levels/*.json solution steps,TC-DAT-005,Specified — not run,test-notes.md §2
+test,TC-DAT-006,REQ-020,art-assets.md §1-5,ArtPipeline,"ArtPipeline, LevelViewBuilder",AST-* 51 base assets; data/asset-register.csv,TC-DAT-006,Specified — not run,test-notes.md §2
+test,TC-DAT-006,REQ-032,asset-engine.md; art-assets.md §5,AssetPrompts,asset-engine.md generator/audit,AST-* 157 outputs; ANM 140; SFX 210; MUS 24; STORE 8,TC-DAT-006,Specified — not run,test-notes.md §2
+test,TC-LVL-001,REQ-012,levels.md §1-5; levels.md §3,GAME-LEVEL-01 / GAME-BALANCE-01,"LevelValidator, BalanceModel",data/levels/LVL-*.json,TC-LVL-001,Specified — not run,test-notes.md §2
+test,TC-LVL-001,REQ-013,mechanics.md §3.2; economy.md §3,GAME-PROGRESS-01,"ProgressService, SCR-PLAY-01",AST-OBJ-006; AST-UI-010,TC-LVL-001,Specified — not run,test-notes.md §2
+test,TC-LVL-001,REQ-016,narrative.md §2; levels.md §4,GAME-BALANCE-01 / GAME-STORY-01,"WalkerView, EventScheduler",AST-CHAR-002..006; SFX-CH-007..031,TC-LVL-001,Specified — not run,test-notes.md §2
+test,TC-GP-001,REQ-001,mechanics.md §2-4,GAME-BALANCE-01 / GAME-SESSION-01,"TumbleController, ObjectView, LevelSession",data/levels/LVL-01-01.json,TC-GP-001,Specified — not run,test-notes.md §2
+test,TC-GP-002,REQ-001,mechanics.md §2-4,GAME-BALANCE-01 / GAME-SESSION-01,"TumbleController, ObjectView, LevelSession",data/levels/LVL-01-01.json,TC-GP-002,Specified — not run,test-notes.md §2
+test,TC-GP-003,REQ-003,mechanics.md §4; simulation.md §2-3,GAME-BALANCE-01 / GAME-SESSION-01,"StackRules, ObjectView",AST-OBJ-001..004; data/levels/LVL-01-03.json,TC-GP-003,Specified — not run,test-notes.md §2
+test,TC-GP-004,REQ-003,mechanics.md §4; simulation.md §2-3,GAME-BALANCE-01 / GAME-SESSION-01,"StackRules, ObjectView",AST-OBJ-001..004; data/levels/LVL-01-03.json,TC-GP-004,Specified — not run,test-notes.md §2
+test,TC-GP-004,REQ-007,mechanics.md §4; simulation.md §4,GAME-BALANCE-01,"ToolRules, ObjectView, TiltDialHud",AST-OBJ-007..012,TC-GP-004,Specified — not run,test-notes.md §2
+test,TC-GP-005,REQ-005,mechanics.md §3.1/§8; simulation.md §3.2,GAME-SESSION-01,"LevelSession, SCR-FAIL-01",AST-UI-006; SFX-GP-031/032,TC-GP-005,Specified — not run,test-notes.md §2
+test,TC-GP-006,REQ-005,mechanics.md §3.1/§8; simulation.md §3.2,GAME-SESSION-01,"LevelSession, SCR-FAIL-01",AST-UI-006; SFX-GP-031/032,TC-GP-006,Specified — not run,test-notes.md §2
+test,TC-GP-007,REQ-006,mechanics.md §3.1-3.2; levels.md §3,GAME-BALANCE-01 / GAME-PROGRESS-01,"GoalEvaluator, StarEvaluator, SCR-WIN-01",AST-UI-010; ANM-UI-040/041,TC-GP-007,Specified — not run,test-notes.md §2
+test,TC-GP-008,REQ-006,mechanics.md §3.1-3.2; levels.md §3,GAME-BALANCE-01 / GAME-PROGRESS-01,"GoalEvaluator, StarEvaluator, SCR-WIN-01",AST-UI-010; ANM-UI-040/041,TC-GP-008,Specified — not run,test-notes.md §2
+test,TC-GP-008,REQ-013,mechanics.md §3.2; economy.md §3,GAME-PROGRESS-01,"ProgressService, SCR-PLAY-01",AST-OBJ-006; AST-UI-010,TC-GP-008,Specified — not run,test-notes.md §2
+test,TC-GP-009,REQ-007,mechanics.md §4; simulation.md §4,GAME-BALANCE-01,"ToolRules, ObjectView, TiltDialHud",AST-OBJ-007..012,TC-GP-009,Specified — not run,test-notes.md §2
+test,TC-GP-010,REQ-007,mechanics.md §4; simulation.md §4,GAME-BALANCE-01,"ToolRules, ObjectView, TiltDialHud",AST-OBJ-007..012,TC-GP-010,Specified — not run,test-notes.md §2
+test,TC-GP-011,REQ-008,mechanics.md §6-7; simulation.md §3.4,GAME-BALANCE-01,"MoodMachine, WalkerView, SCR-PRE-01",SFX-GP-027..029; ANM-CH-*,TC-GP-011,Specified — not run,test-notes.md §2
+test,TC-GP-012,REQ-008,mechanics.md §6-7; simulation.md §3.4,GAME-BALANCE-01,"MoodMachine, WalkerView, SCR-PRE-01",SFX-GP-027..029; ANM-CH-*,TC-GP-012,Specified — not run,test-notes.md §2
+test,TC-GP-012,REQ-011,mechanics.md §7; levels.md §5,GAME-HINT-01 / GAME-SESSION-01,"HintService, SCR-HINT-01",data/levels/*.json solution steps,TC-GP-012,Specified — not run,test-notes.md §2
+test,TC-GP-013,REQ-011,mechanics.md §7; levels.md §5,GAME-HINT-01 / GAME-SESSION-01,"HintService, SCR-HINT-01",data/levels/*.json solution steps,TC-GP-013,Specified — not run,test-notes.md §2
+test,TC-GP-014,REQ-011,mechanics.md §7; levels.md §5,GAME-HINT-01 / GAME-SESSION-01,"HintService, SCR-HINT-01",data/levels/*.json solution steps,TC-GP-014,Specified — not run,test-notes.md §2
+test,TC-GP-015,REQ-011,mechanics.md §7; levels.md §5,GAME-HINT-01 / GAME-SESSION-01,"HintService, SCR-HINT-01",data/levels/*.json solution steps,TC-GP-015,Specified — not run,test-notes.md §2
+test,TC-GP-016,REQ-013,mechanics.md §3.2; economy.md §3,GAME-PROGRESS-01,"ProgressService, SCR-PLAY-01",AST-OBJ-006; AST-UI-010,TC-GP-016,Specified — not run,test-notes.md §2
+test,TC-GP-017,REQ-016,narrative.md §2; levels.md §4,GAME-BALANCE-01 / GAME-STORY-01,"WalkerView, EventScheduler",AST-CHAR-002..006; SFX-CH-007..031,TC-GP-017,Specified — not run,test-notes.md §2
+test,TC-PRG-001,REQ-015,economy.md §2-5,GAME-PROGRESS-01,"ProgressService, SCR-MAP-01, SCR-LOG-01",AST-UI-011; BOND-01..15,TC-PRG-001,Specified — not run,test-notes.md §2
+test,TC-PRG-002,REQ-006,mechanics.md §3.1-3.2; levels.md §3,GAME-BALANCE-01 / GAME-PROGRESS-01,"GoalEvaluator, StarEvaluator, SCR-WIN-01",AST-UI-010; ANM-UI-040/041,TC-PRG-002,Specified — not run,test-notes.md §2
+test,TC-PRG-002,REQ-015,economy.md §2-5,GAME-PROGRESS-01,"ProgressService, SCR-MAP-01, SCR-LOG-01",AST-UI-011; BOND-01..15,TC-PRG-002,Specified — not run,test-notes.md §2
+test,TC-PRG-003,REQ-013,mechanics.md §3.2; economy.md §3,GAME-PROGRESS-01,"ProgressService, SCR-PLAY-01",AST-OBJ-006; AST-UI-010,TC-PRG-003,Specified — not run,test-notes.md §2
+test,TC-PRG-003,REQ-015,economy.md §2-5,GAME-PROGRESS-01,"ProgressService, SCR-MAP-01, SCR-LOG-01",AST-UI-011; BOND-01..15,TC-PRG-003,Specified — not run,test-notes.md §2
+test,TC-PRG-004,REQ-014,narrative.md §3-5,GAME-STORY-01,"SCR-STORY-01, StoryService",STB-001..028; AST-UI-012,TC-PRG-004,Specified — not run,test-notes.md §2
+test,TC-PRG-004,REQ-015,economy.md §2-5,GAME-PROGRESS-01,"ProgressService, SCR-MAP-01, SCR-LOG-01",AST-UI-011; BOND-01..15,TC-PRG-004,Specified — not run,test-notes.md §2
+test,TC-PRG-005,REQ-015,economy.md §2-5,GAME-PROGRESS-01,"ProgressService, SCR-MAP-01, SCR-LOG-01",AST-UI-011; BOND-01..15,TC-PRG-005,Specified — not run,test-notes.md §2
+test,TC-PRG-005,REQ-030,ethics-audit.md ETH-001..034,Ethics,All systems,ethics-audit.md; reward-map.md,TC-PRG-005,Specified — not run,test-notes.md §2
+test,TC-STO-001,REQ-014,narrative.md §3-5,GAME-STORY-01,"SCR-STORY-01, StoryService",STB-001..028; AST-UI-012,TC-STO-001,Specified — not run,test-notes.md §2
+test,TC-STO-002,REQ-014,narrative.md §3-5,GAME-STORY-01,"SCR-STORY-01, StoryService",STB-001..028; AST-UI-012,TC-STO-002,Specified — not run,test-notes.md §2
+test,TC-STO-003,REQ-014,narrative.md §3-5,GAME-STORY-01,"SCR-STORY-01, StoryService",STB-001..028; AST-UI-012,TC-STO-003,Specified — not run,test-notes.md §2
+test,TC-STO-003,REQ-019,accessibility-localization.md §5; screens-and-ui.md §6,GAME-LOCALIZATION-01,"LocalizationTable, LocalizedText",AST-FONT-001/002; Strings_en.json,TC-STO-003,Specified — not run,test-notes.md §2
+test,TC-ANI-001,REQ-021,animation-audio.md §1-4,GAME-ANIM / GAME-VFX-01,"Animator, VfxDirector, UIManager",ANM-* 140 sheets,TC-ANI-001,Specified — not run,test-notes.md §2
+test,TC-ANI-002,REQ-021,animation-audio.md §1-4,GAME-ANIM / GAME-VFX-01,"Animator, VfxDirector, UIManager",ANM-* 140 sheets,TC-ANI-002,Specified — not run,test-notes.md §2
+test,TC-ANI-003,REQ-021,animation-audio.md §1-4,GAME-ANIM / GAME-VFX-01,"Animator, VfxDirector, UIManager",ANM-* 140 sheets,TC-ANI-003,Specified — not run,test-notes.md §2
+test,TC-ANI-004,REQ-021,animation-audio.md §1-4,GAME-ANIM / GAME-VFX-01,"Animator, VfxDirector, UIManager",ANM-* 140 sheets,TC-ANI-004,Specified — not run,test-notes.md §2
+test,TC-ANI-004,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-ANI-004,Specified — not run,test-notes.md §2
+test,TC-ANI-005,REQ-021,animation-audio.md §1-4,GAME-ANIM / GAME-VFX-01,"Animator, VfxDirector, UIManager",ANM-* 140 sheets,TC-ANI-005,Specified — not run,test-notes.md §2
+test,TC-ANI-006,REQ-016,narrative.md §2; levels.md §4,GAME-BALANCE-01 / GAME-STORY-01,"WalkerView, EventScheduler",AST-CHAR-002..006; SFX-CH-007..031,TC-ANI-006,Specified — not run,test-notes.md §2
+test,TC-ANI-006,REQ-021,animation-audio.md §1-4,GAME-ANIM / GAME-VFX-01,"Animator, VfxDirector, UIManager",ANM-* 140 sheets,TC-ANI-006,Specified — not run,test-notes.md §2
+test,TC-ANI-007,REQ-021,animation-audio.md §1-4,GAME-ANIM / GAME-VFX-01,"Animator, VfxDirector, UIManager",ANM-* 140 sheets,TC-ANI-007,Specified — not run,test-notes.md §2
+test,TC-ANI-007,REQ-020,art-assets.md §1-5,ArtPipeline,"ArtPipeline, LevelViewBuilder",AST-* 51 base assets; data/asset-register.csv,TC-ANI-007,Specified — not run,test-notes.md §2
+test,TC-ANI-008,REQ-021,animation-audio.md §1-4,GAME-ANIM / GAME-VFX-01,"Animator, VfxDirector, UIManager",ANM-* 140 sheets,TC-ANI-008,Specified — not run,test-notes.md §2
+test,TC-ANI-008,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-ANI-008,Specified — not run,test-notes.md §2
+test,TC-AUD-001,REQ-022,animation-audio.md §5-7,GAME-AUDIO-01,"AudioManager, HapticService",SFX-*; MUS-*; HAP-001..007,TC-AUD-001,Specified — not run,test-notes.md §2
+test,TC-AUD-002,REQ-022,animation-audio.md §5-7,GAME-AUDIO-01,"AudioManager, HapticService",SFX-*; MUS-*; HAP-001..007,TC-AUD-002,Specified — not run,test-notes.md §2
+test,TC-AUD-003,REQ-022,animation-audio.md §5-7,GAME-AUDIO-01,"AudioManager, HapticService",SFX-*; MUS-*; HAP-001..007,TC-AUD-003,Specified — not run,test-notes.md §2
+test,TC-AUD-003,REQ-016,narrative.md §2; levels.md §4,GAME-BALANCE-01 / GAME-STORY-01,"WalkerView, EventScheduler",AST-CHAR-002..006; SFX-CH-007..031,TC-AUD-003,Specified — not run,test-notes.md §2
+test,TC-AUD-004,REQ-022,animation-audio.md §5-7,GAME-AUDIO-01,"AudioManager, HapticService",SFX-*; MUS-*; HAP-001..007,TC-AUD-004,Specified — not run,test-notes.md §2
+test,TC-AUD-005,REQ-022,animation-audio.md §5-7,GAME-AUDIO-01,"AudioManager, HapticService",SFX-*; MUS-*; HAP-001..007,TC-AUD-005,Specified — not run,test-notes.md §2
+test,TC-AUD-006,REQ-022,animation-audio.md §5-7,GAME-AUDIO-01,"AudioManager, HapticService",SFX-*; MUS-*; HAP-001..007,TC-AUD-006,Specified — not run,test-notes.md §2
+test,TC-AUD-007,REQ-022,animation-audio.md §5-7,GAME-AUDIO-01,"AudioManager, HapticService",SFX-*; MUS-*; HAP-001..007,TC-AUD-007,Specified — not run,test-notes.md §2
+test,TC-AUD-008,REQ-022,animation-audio.md §5-7,GAME-AUDIO-01,"AudioManager, HapticService",SFX-*; MUS-*; HAP-001..007,TC-AUD-008,Specified — not run,test-notes.md §2
+test,TC-AUD-008,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-AUD-008,Specified — not run,test-notes.md §2
+test,TC-AUD-009,REQ-022,animation-audio.md §5-7,GAME-AUDIO-01,"AudioManager, HapticService",SFX-*; MUS-*; HAP-001..007,TC-AUD-009,Specified — not run,test-notes.md §2
+test,TC-AUD-010,REQ-022,animation-audio.md §5-7,GAME-AUDIO-01,"AudioManager, HapticService",SFX-*; MUS-*; HAP-001..007,TC-AUD-010,Specified — not run,test-notes.md §2
+test,TC-AUD-010,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-AUD-010,Specified — not run,test-notes.md §2
+test,TC-AUD-011,REQ-022,animation-audio.md §5-7,GAME-AUDIO-01,"AudioManager, HapticService",SFX-*; MUS-*; HAP-001..007,TC-AUD-011,Specified — not run,test-notes.md §2
+test,TC-AUD-011,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-AUD-011,Specified — not run,test-notes.md §2
+test,TC-AUD-012,REQ-022,animation-audio.md §5-7,GAME-AUDIO-01,"AudioManager, HapticService",SFX-*; MUS-*; HAP-001..007,TC-AUD-012,Specified — not run,test-notes.md §2
+test,TC-UI-001,REQ-017,screens-and-ui.md §1-2/§10,GAME-UI-01,"UIManager, SCR-*",AST-UI-001..012; ANM-UI-*,TC-UI-001,Specified — not run,test-notes.md §2
+test,TC-UI-002,REQ-017,screens-and-ui.md §1-2/§10,GAME-UI-01,"UIManager, SCR-*",AST-UI-001..012; ANM-UI-*,TC-UI-002,Specified — not run,test-notes.md §2
+test,TC-UI-003,REQ-017,screens-and-ui.md §1-2/§10,GAME-UI-01,"UIManager, SCR-*",AST-UI-001..012; ANM-UI-*,TC-UI-003,Specified — not run,test-notes.md §2
+test,TC-UI-004,REQ-017,screens-and-ui.md §1-2/§10,GAME-UI-01,"UIManager, SCR-*",AST-UI-001..012; ANM-UI-*,TC-UI-004,Specified — not run,test-notes.md §2
+test,TC-UI-005,REQ-017,screens-and-ui.md §1-2/§10,GAME-UI-01,"UIManager, SCR-*",AST-UI-001..012; ANM-UI-*,TC-UI-005,Specified — not run,test-notes.md §2
+test,TC-UI-006,REQ-017,screens-and-ui.md §1-2/§10,GAME-UI-01,"UIManager, SCR-*",AST-UI-001..012; ANM-UI-*,TC-UI-006,Specified — not run,test-notes.md §2
+test,TC-UI-006,REQ-011,mechanics.md §7; levels.md §5,GAME-HINT-01 / GAME-SESSION-01,"HintService, SCR-HINT-01",data/levels/*.json solution steps,TC-UI-006,Specified — not run,test-notes.md §2
+test,TC-UI-007,REQ-017,screens-and-ui.md §1-2/§10,GAME-UI-01,"UIManager, SCR-*",AST-UI-001..012; ANM-UI-*,TC-UI-007,Specified — not run,test-notes.md §2
+test,TC-UI-007,REQ-006,mechanics.md §3.1-3.2; levels.md §3,GAME-BALANCE-01 / GAME-PROGRESS-01,"GoalEvaluator, StarEvaluator, SCR-WIN-01",AST-UI-010; ANM-UI-040/041,TC-UI-007,Specified — not run,test-notes.md §2
+test,TC-UI-008,REQ-017,screens-and-ui.md §1-2/§10,GAME-UI-01,"UIManager, SCR-*",AST-UI-001..012; ANM-UI-*,TC-UI-008,Specified — not run,test-notes.md §2
+test,TC-UI-008,REQ-005,mechanics.md §3.1/§8; simulation.md §3.2,GAME-SESSION-01,"LevelSession, SCR-FAIL-01",AST-UI-006; SFX-GP-031/032,TC-UI-008,Specified — not run,test-notes.md §2
+test,TC-UI-009,REQ-017,screens-and-ui.md §1-2/§10,GAME-UI-01,"UIManager, SCR-*",AST-UI-001..012; ANM-UI-*,TC-UI-009,Specified — not run,test-notes.md §2
+test,TC-UI-009,REQ-014,narrative.md §3-5,GAME-STORY-01,"SCR-STORY-01, StoryService",STB-001..028; AST-UI-012,TC-UI-009,Specified — not run,test-notes.md §2
+test,TC-UI-010,REQ-017,screens-and-ui.md §1-2/§10,GAME-UI-01,"UIManager, SCR-*",AST-UI-001..012; ANM-UI-*,TC-UI-010,Specified — not run,test-notes.md §2
+test,TC-UI-010,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-UI-010,Specified — not run,test-notes.md §2
+test,TC-UI-011,REQ-017,screens-and-ui.md §1-2/§10,GAME-UI-01,"UIManager, SCR-*",AST-UI-001..012; ANM-UI-*,TC-UI-011,Specified — not run,test-notes.md §2
+test,TC-UI-011,REQ-029,analytics-privacy.md §1-4,GAME-ANALYTICS-01 / GAME-CONSENT-01,"AnalyticsRecorder, ConsentService, SCR-CONSENT-01",ANL-001..025,TC-UI-011,Specified — not run,test-notes.md §2
+test,TC-UI-012,REQ-017,screens-and-ui.md §1-2/§10,GAME-UI-01,"UIManager, SCR-*",AST-UI-001..012; ANM-UI-*,TC-UI-012,Specified — not run,test-notes.md §2
+test,TC-UI-013,REQ-017,screens-and-ui.md §1-2/§10,GAME-UI-01,"UIManager, SCR-*",AST-UI-001..012; ANM-UI-*,TC-UI-013,Specified — not run,test-notes.md §2
+test,TC-UI-013,REQ-019,accessibility-localization.md §5; screens-and-ui.md §6,GAME-LOCALIZATION-01,"LocalizationTable, LocalizedText",AST-FONT-001/002; Strings_en.json,TC-UI-013,Specified — not run,test-notes.md §2
+test,TC-UI-014,REQ-018,screens-and-ui.md §4-8,GAME-UI-01,"UIManager, component prefabs",AST-UI-001..012; AST-ICON-002,TC-UI-014,Specified — not run,test-notes.md §2
+test,TC-UI-015,REQ-017,screens-and-ui.md §1-2/§10,GAME-UI-01,"UIManager, SCR-*",AST-UI-001..012; ANM-UI-*,TC-UI-015,Specified — not run,test-notes.md §2
+test,TC-UI-016,REQ-017,screens-and-ui.md §1-2/§10,GAME-UI-01,"UIManager, SCR-*",AST-UI-001..012; ANM-UI-*,TC-UI-016,Specified — not run,test-notes.md §2
+test,TC-UI-016,REQ-027,technical-plan.md §6; release-legal.md §1,GAME-LIFECYCLE-01,"PlatformLifecycle, UIManager",platform builds; POL-001..010,TC-UI-016,Specified — not run,test-notes.md §2
+test,TC-A11Y-001,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-A11Y-001,Specified — not run,test-notes.md §2
+test,TC-A11Y-002,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-A11Y-002,Specified — not run,test-notes.md §2
+test,TC-A11Y-002,REQ-022,animation-audio.md §5-7,GAME-AUDIO-01,"AudioManager, HapticService",SFX-*; MUS-*; HAP-001..007,TC-A11Y-002,Specified — not run,test-notes.md §2
+test,TC-A11Y-003,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-A11Y-003,Specified — not run,test-notes.md §2
+test,TC-A11Y-003,REQ-009,mechanics.md §2; screens-and-ui.md §7-8,GAME-INPUT-01,"IInputIntents, UINavigator",AST-UI-001..003,TC-A11Y-003,Specified — not run,test-notes.md §2
+test,TC-A11Y-004,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-A11Y-004,Specified — not run,test-notes.md §2
+test,TC-A11Y-005,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-A11Y-005,Specified — not run,test-notes.md §2
+test,TC-A11Y-006,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-A11Y-006,Specified — not run,test-notes.md §2
+test,TC-A11Y-007,REQ-019,accessibility-localization.md §5; screens-and-ui.md §6,GAME-LOCALIZATION-01,"LocalizationTable, LocalizedText",AST-FONT-001/002; Strings_en.json,TC-A11Y-007,Specified — not run,test-notes.md §2
+test,TC-A11Y-007,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-A11Y-007,Specified — not run,test-notes.md §2
+test,TC-A11Y-008,REQ-019,accessibility-localization.md §5; screens-and-ui.md §6,GAME-LOCALIZATION-01,"LocalizationTable, LocalizedText",AST-FONT-001/002; Strings_en.json,TC-A11Y-008,Specified — not run,test-notes.md §2
+test,TC-A11Y-008,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-A11Y-008,Specified — not run,test-notes.md §2
+test,TC-A11Y-009,REQ-019,accessibility-localization.md §5; screens-and-ui.md §6,GAME-LOCALIZATION-01,"LocalizationTable, LocalizedText",AST-FONT-001/002; Strings_en.json,TC-A11Y-009,Specified — not run,test-notes.md §2
+test,TC-A11Y-010,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-A11Y-010,Specified — not run,test-notes.md §2
+test,TC-A11Y-010,REQ-010,mechanics.md §6; levels.md §2,GAME-TUTORIAL-01,"TutorialCoachView, SCR-TUT-01",ANM-TUT-001..004,TC-A11Y-010,Specified — not run,test-notes.md §2
+test,TC-SAV-001,REQ-025,technical-plan.md §3,GAME-SAVE-01,"SaveService, SCR-ERR-01",SaveData v1 JSON; save.bak,TC-SAV-001,Specified — not run,test-notes.md §2
+test,TC-SAV-002,REQ-025,technical-plan.md §3,GAME-SAVE-01,"SaveService, SCR-ERR-01",SaveData v1 JSON; save.bak,TC-SAV-002,Specified — not run,test-notes.md §2
+test,TC-SAV-003,REQ-025,technical-plan.md §3,GAME-SAVE-01,"SaveService, SCR-ERR-01",SaveData v1 JSON; save.bak,TC-SAV-003,Specified — not run,test-notes.md §2
+test,TC-SAV-004,REQ-025,technical-plan.md §3,GAME-SAVE-01,"SaveService, SCR-ERR-01",SaveData v1 JSON; save.bak,TC-SAV-004,Specified — not run,test-notes.md §2
+test,TC-SAV-005,REQ-025,technical-plan.md §3,GAME-SAVE-01,"SaveService, SCR-ERR-01",SaveData v1 JSON; save.bak,TC-SAV-005,Specified — not run,test-notes.md §2
+test,TC-SAV-006,REQ-025,technical-plan.md §3,GAME-SAVE-01,"SaveService, SCR-ERR-01",SaveData v1 JSON; save.bak,TC-SAV-006,Specified — not run,test-notes.md §2
+test,TC-SAV-007,REQ-025,technical-plan.md §3,GAME-SAVE-01,"SaveService, SCR-ERR-01",SaveData v1 JSON; save.bak,TC-SAV-007,Specified — not run,test-notes.md §2
+test,TC-SAV-007,REQ-027,technical-plan.md §6; release-legal.md §1,GAME-LIFECYCLE-01,"PlatformLifecycle, UIManager",platform builds; POL-001..010,TC-SAV-007,Specified — not run,test-notes.md §2
+test,TC-PRF-001,REQ-026,technical-plan.md §5,UnityProject,"Profiler/CI budgets, SimulationRunner",device budgets; LevelViewBuilder,TC-PRF-001,Specified — not run,test-notes.md §2
+test,TC-PRF-002,REQ-026,technical-plan.md §5,UnityProject,"Profiler/CI budgets, SimulationRunner",device budgets; LevelViewBuilder,TC-PRF-002,Specified — not run,test-notes.md §2
+test,TC-PRF-003,REQ-026,technical-plan.md §5,UnityProject,"Profiler/CI budgets, SimulationRunner",device budgets; LevelViewBuilder,TC-PRF-003,Specified — not run,test-notes.md §2
+test,TC-PRF-004,REQ-026,technical-plan.md §5,UnityProject,"Profiler/CI budgets, SimulationRunner",device budgets; LevelViewBuilder,TC-PRF-004,Specified — not run,test-notes.md §2
+test,TC-PRF-004,REQ-024,simulation.md §2-3; technical-plan.md §4,GAME-BALANCE-01,"BalanceModel, SimulationRunner",data/levels/LVL-*.json,TC-PRF-004,Specified — not run,test-notes.md §2
+test,TC-PRF-005,REQ-026,technical-plan.md §5,UnityProject,"Profiler/CI budgets, SimulationRunner",device budgets; LevelViewBuilder,TC-PRF-005,Specified — not run,test-notes.md §2
+test,TC-PLT-001,REQ-027,technical-plan.md §6; release-legal.md §1,GAME-LIFECYCLE-01,"PlatformLifecycle, UIManager",platform builds; POL-001..010,TC-PLT-001,Specified — not run,test-notes.md §2
+test,TC-PLT-002,REQ-027,technical-plan.md §6; release-legal.md §1,GAME-LIFECYCLE-01,"PlatformLifecycle, UIManager",platform builds; POL-001..010,TC-PLT-002,Specified — not run,test-notes.md §2
+test,TC-PLT-003,REQ-027,technical-plan.md §6; release-legal.md §1,GAME-LIFECYCLE-01,"PlatformLifecycle, UIManager",platform builds; POL-001..010,TC-PLT-003,Specified — not run,test-notes.md §2
+test,TC-PLT-004,REQ-027,technical-plan.md §6; release-legal.md §1,GAME-LIFECYCLE-01,"PlatformLifecycle, UIManager",platform builds; POL-001..010,TC-PLT-004,Specified — not run,test-notes.md §2
+test,TC-TEC-001,REQ-023,technical-plan.md §1/§7/§10,UnityProject,"BootStrap, CI pipeline",Unity 6000.3 LTS; URP 2D; packages,TC-TEC-001,Specified — not run,test-notes.md §2
+test,TC-BLD-001,REQ-023,technical-plan.md §1/§7/§10,UnityProject,"BootStrap, CI pipeline",Unity 6000.3 LTS; URP 2D; packages,TC-BLD-001,Specified — not run,test-notes.md §2
+test,TC-ANL-001,REQ-029,analytics-privacy.md §1-4,GAME-ANALYTICS-01 / GAME-CONSENT-01,"AnalyticsRecorder, ConsentService, SCR-CONSENT-01",ANL-001..025,TC-ANL-001,Specified — not run,test-notes.md §2
+test,TC-ANL-002,REQ-029,analytics-privacy.md §1-4,GAME-ANALYTICS-01 / GAME-CONSENT-01,"AnalyticsRecorder, ConsentService, SCR-CONSENT-01",ANL-001..025,TC-ANL-002,Specified — not run,test-notes.md §2
+test,TC-ANL-003,REQ-029,analytics-privacy.md §1-4,GAME-ANALYTICS-01 / GAME-CONSENT-01,"AnalyticsRecorder, ConsentService, SCR-CONSENT-01",ANL-001..025,TC-ANL-003,Specified — not run,test-notes.md §2
+test,TC-ANL-004,REQ-029,analytics-privacy.md §1-4,GAME-ANALYTICS-01 / GAME-CONSENT-01,"AnalyticsRecorder, ConsentService, SCR-CONSENT-01",ANL-001..025,TC-ANL-004,Specified — not run,test-notes.md §2
+test,TC-ANL-005,REQ-029,analytics-privacy.md §1-4,GAME-ANALYTICS-01 / GAME-CONSENT-01,"AnalyticsRecorder, ConsentService, SCR-CONSENT-01",ANL-001..025,TC-ANL-005,Specified — not run,test-notes.md §2
+test,TC-ANL-006,REQ-029,analytics-privacy.md §1-4,GAME-ANALYTICS-01 / GAME-CONSENT-01,"AnalyticsRecorder, ConsentService, SCR-CONSENT-01",ANL-001..025,TC-ANL-006,Specified — not run,test-notes.md §2
+test,TC-ETH-001,REQ-030,ethics-audit.md ETH-001..034,Ethics,All systems,ethics-audit.md; reward-map.md,TC-ETH-001,Specified — not run,test-notes.md §2
+test,TC-ETH-002,REQ-030,ethics-audit.md ETH-001..034,Ethics,All systems,ethics-audit.md; reward-map.md,TC-ETH-002,Specified — not run,test-notes.md §2
+test,TC-REL-001,REQ-031,release-legal.md §1-5; registers/policy-register.md,Release,"Producer/legal processes, StorePipeline",POL-001..010; STORE-001..008; SHOT-001..006,TC-REL-001,Specified — not run,test-notes.md §2
+test,TC-REL-002,REQ-031,release-legal.md §1-5; registers/policy-register.md,Release,"Producer/legal processes, StorePipeline",POL-001..010; STORE-001..008; SHOT-001..006,TC-REL-002,Specified — not run,test-notes.md §2
+test,TC-REL-003,REQ-031,release-legal.md §1-5; registers/policy-register.md,Release,"Producer/legal processes, StorePipeline",POL-001..010; STORE-001..008; SHOT-001..006,TC-REL-003,Specified — not run,test-notes.md §2
+test,TC-ART-001,REQ-020,art-assets.md §1-5,ArtPipeline,"ArtPipeline, LevelViewBuilder",AST-* 51 base assets; data/asset-register.csv,TC-ART-001,Specified — not run,test-notes.md §2
+test,TC-ART-001,REQ-032,asset-engine.md; art-assets.md §5,AssetPrompts,asset-engine.md generator/audit,AST-* 157 outputs; ANM 140; SFX 210; MUS 24; STORE 8,TC-ART-001,Specified — not run,test-notes.md §2
+test,TC-ART-002,REQ-020,art-assets.md §1-5,ArtPipeline,"ArtPipeline, LevelViewBuilder",AST-* 51 base assets; data/asset-register.csv,TC-ART-002,Specified — not run,test-notes.md §2
+test,TC-ART-003,REQ-020,art-assets.md §1-5,ArtPipeline,"ArtPipeline, LevelViewBuilder",AST-* 51 base assets; data/asset-register.csv,TC-ART-003,Specified — not run,test-notes.md §2
+test,TC-TUT-001,REQ-010,mechanics.md §6; levels.md §2,GAME-TUTORIAL-01,"TutorialCoachView, SCR-TUT-01",ANM-TUT-001..004,TC-TUT-001,Specified — not run,test-notes.md §2
+test,TC-TUT-002,REQ-010,mechanics.md §6; levels.md §2,GAME-TUTORIAL-01,"TutorialCoachView, SCR-TUT-01",ANM-TUT-001..004,TC-TUT-002,Specified — not run,test-notes.md §2
+test,TC-TUT-003,REQ-010,mechanics.md §6; levels.md §2,GAME-TUTORIAL-01,"TutorialCoachView, SCR-TUT-01",ANM-TUT-001..004,TC-TUT-003,Specified — not run,test-notes.md §2
+test,TC-TUT-003,REQ-028,accessibility-localization.md §1-4,GAME-A11Y,"AccessibilitySettings, TiltDialHud, VfxDirector",AST-UI-008; AST-ICON-002; ANM-* RM,TC-TUT-003,Specified — not run,test-notes.md §2
+test,TC-TUT-004,REQ-010,mechanics.md §6; levels.md §2,GAME-TUTORIAL-01,"TutorialCoachView, SCR-TUT-01",ANM-TUT-001..004,TC-TUT-004,Specified — not run,test-notes.md §2
+test,TC-TUT-005,REQ-010,mechanics.md §6; levels.md §2,GAME-TUTORIAL-01,"TutorialCoachView, SCR-TUT-01",ANM-TUT-001..004,TC-TUT-005,Specified — not run,test-notes.md §2
+test,TC-ERR-001,REQ-017,screens-and-ui.md §1-2/§10,GAME-UI-01,"UIManager, SCR-*",AST-UI-001..012; ANM-UI-*,TC-ERR-001,Specified — not run,test-notes.md §2
+test,TC-ERR-001,REQ-025,technical-plan.md §3,GAME-SAVE-01,"SaveService, SCR-ERR-01",SaveData v1 JSON; save.bak,TC-ERR-001,Specified — not run,test-notes.md §2
+story_beat,STB-001,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-001,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-002,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-002,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-003,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-003,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-004,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-004,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-005,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-005,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-006,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-006,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-007,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-007,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-008,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-008,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-009,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-009,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-010,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-010,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-011,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-011,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-012,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-012,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-013,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-013,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-014,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-014,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-015,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-015,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-016,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-016,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-017,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-017,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-018,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-018,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-019,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-019,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-020,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-020,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-021,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-021,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-022,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-022,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-023,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-023,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-024,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-024,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-025,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-025,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-026,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-026,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-027,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-027,TC-STO-002,Specified,narrative.md §4
+story_beat,STB-028,REQ-014,narrative.md §3-4,GAME-STORY-01,SCR-STORY-01 / StoryService,STB-028,TC-STO-002,Specified,narrative.md §4
+epilogue,EPI-001,REQ-014,narrative.md §4,GAME-STORY-01,SCR-CRED-01 / SCR-LOG-01,EPI-001,TC-PRG-004,Specified,narrative.md §4
+epilogue,EPI-002,REQ-014,narrative.md §4,GAME-STORY-01,SCR-CRED-01 / SCR-LOG-01,EPI-002,TC-PRG-004,Specified,narrative.md §4
+epilogue,EPI-003,REQ-014,narrative.md §4,GAME-STORY-01,SCR-CRED-01 / SCR-LOG-01,EPI-003,TC-PRG-004,Specified,narrative.md §4
+screen,SCR-BOOT-01,REQ-017,screens-and-ui.md §2,GAME-UI-01,SCR-BOOT-01,AST-UI-001..012; AST-ICON-002,TC-UI-001,Specified,screens-and-ui.md §2
+screen,SCR-MENU-01,REQ-017,screens-and-ui.md §2,GAME-UI-01,SCR-MENU-01,AST-UI-001..012; AST-ICON-002,TC-UI-002,Specified,screens-and-ui.md §2
+screen,SCR-MAP-01,REQ-017,screens-and-ui.md §2,GAME-UI-01,SCR-MAP-01,AST-UI-001..012; AST-ICON-002,TC-UI-003,Specified,screens-and-ui.md §2
+screen,SCR-PRE-01,REQ-017,screens-and-ui.md §2,GAME-UI-01,SCR-PRE-01,AST-UI-001..012; AST-ICON-002,TC-UI-005,Specified,screens-and-ui.md §2
+screen,SCR-PLAY-01,REQ-017,screens-and-ui.md §2,GAME-UI-01,SCR-PLAY-01,AST-UI-001..012; AST-ICON-002,TC-UI-004,Specified,screens-and-ui.md §2
+screen,SCR-TUT-01,REQ-017,screens-and-ui.md §2,GAME-UI-01,SCR-TUT-01,AST-UI-001..012; AST-ICON-002,TC-TUT-002,Specified,screens-and-ui.md §2
+screen,SCR-STORY-01,REQ-017,screens-and-ui.md §2,GAME-UI-01,SCR-STORY-01,AST-UI-001..012; AST-ICON-002,TC-UI-009,Specified,screens-and-ui.md §2
+screen,SCR-PAUSE-01,REQ-017,screens-and-ui.md §2,GAME-UI-01,SCR-PAUSE-01,AST-UI-001..012; AST-ICON-002,TC-UI-004,Specified,screens-and-ui.md §2
+screen,SCR-HINT-01,REQ-017,screens-and-ui.md §2,GAME-UI-01,SCR-HINT-01,AST-UI-001..012; AST-ICON-002,TC-UI-006,Specified,screens-and-ui.md §2
+screen,SCR-WIN-01,REQ-017,screens-and-ui.md §2,GAME-UI-01,SCR-WIN-01,AST-UI-001..012; AST-ICON-002,TC-UI-007,Specified,screens-and-ui.md §2
+screen,SCR-FAIL-01,REQ-017,screens-and-ui.md §2,GAME-UI-01,SCR-FAIL-01,AST-UI-001..012; AST-ICON-002,TC-UI-008,Specified,screens-and-ui.md §2
+screen,SCR-LOG-01,REQ-017,screens-and-ui.md §2,GAME-UI-01,SCR-LOG-01,AST-UI-001..012; AST-ICON-002,TC-PRG-004,Specified,screens-and-ui.md §2
+screen,SCR-SET-01,REQ-017,screens-and-ui.md §2,GAME-UI-01,SCR-SET-01,AST-UI-001..012; AST-ICON-002,TC-UI-010,Specified,screens-and-ui.md §2
+screen,SCR-CONSENT-01,REQ-017,screens-and-ui.md §2,GAME-UI-01,SCR-CONSENT-01,AST-UI-001..012; AST-ICON-002,TC-UI-011,Specified,screens-and-ui.md §2
+screen,SCR-CRED-01,REQ-017,screens-and-ui.md §2,GAME-UI-01,SCR-CRED-01,AST-UI-001..012; AST-ICON-002,TC-UI-002,Specified,screens-and-ui.md §2
+screen,SCR-ERR-01,REQ-017,screens-and-ui.md §2,GAME-UI-01,SCR-ERR-01,AST-UI-001..012; AST-ICON-002,TC-ERR-001,Specified,screens-and-ui.md §2
+screen,SCR-QUIT-01,REQ-017,screens-and-ui.md §2,GAME-UI-01,SCR-QUIT-01,AST-UI-001..012; AST-ICON-002,TC-UI-012,Specified,screens-and-ui.md §2
+level,LVL-01-01,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,data/levels/LVL-01-01.json,TC-LVL-001,Specified — sample fixture,levels.md §1-4
+level,LVL-01-02,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,levels.md#LVL-01-02,TC-LVL-001,Specified — production authoring,levels.md §1-4
+level,LVL-01-03,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,data/levels/LVL-01-03.json,TC-LVL-001,Specified — sample fixture,levels.md §1-4
+level,LVL-01-04,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,levels.md#LVL-01-04,TC-LVL-001,Specified — production authoring,levels.md §1-4
+level,LVL-01-05,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,levels.md#LVL-01-05,TC-LVL-001,Specified — production authoring,levels.md §1-4
+level,LVL-01-06,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,levels.md#LVL-01-06,TC-LVL-001,Specified — production authoring,levels.md §1-4
+level,LVL-02-01,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,data/levels/LVL-02-01.json,TC-LVL-001,Specified — sample fixture,levels.md §1-4
+level,LVL-02-02,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,levels.md#LVL-02-02,TC-LVL-001,Specified — production authoring,levels.md §1-4
+level,LVL-02-03,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,levels.md#LVL-02-03,TC-LVL-001,Specified — production authoring,levels.md §1-4
+level,LVL-02-04,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,levels.md#LVL-02-04,TC-LVL-001,Specified — production authoring,levels.md §1-4
+level,LVL-02-05,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,levels.md#LVL-02-05,TC-LVL-001,Specified — production authoring,levels.md §1-4
+level,LVL-02-06,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,data/levels/LVL-02-06.json,TC-LVL-001,Specified — sample fixture,levels.md §1-4
+level,LVL-03-01,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,levels.md#LVL-03-01,TC-LVL-001,Specified — production authoring,levels.md §1-4
+level,LVL-03-02,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,data/levels/LVL-03-02.json,TC-LVL-001,Specified — sample fixture,levels.md §1-4
+level,LVL-03-03,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,levels.md#LVL-03-03,TC-LVL-001,Specified — production authoring,levels.md §1-4
+level,LVL-03-04,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,levels.md#LVL-03-04,TC-LVL-001,Specified — production authoring,levels.md §1-4
+level,LVL-03-05,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,data/levels/LVL-03-05.json,TC-LVL-001,Specified — sample fixture,levels.md §1-4
+level,LVL-03-06,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,levels.md#LVL-03-06,TC-LVL-001,Specified — production authoring,levels.md §1-4
+level,LVL-04-01,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,levels.md#LVL-04-01,TC-LVL-001,Specified — production authoring,levels.md §1-4
+level,LVL-04-02,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,data/levels/LVL-04-02.json,TC-LVL-001,Specified — sample fixture,levels.md §1-4
+level,LVL-04-03,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,levels.md#LVL-04-03,TC-LVL-001,Specified — production authoring,levels.md §1-4
+level,LVL-04-04,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,levels.md#LVL-04-04,TC-LVL-001,Specified — production authoring,levels.md §1-4
+level,LVL-04-05,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,levels.md#LVL-04-05,TC-LVL-001,Specified — production authoring,levels.md §1-4
+level,LVL-04-06,REQ-012,levels.md §1-4,GAME-LEVEL-01 / GAME-BALANCE-01,PF-GAMEPLAY-LEVEL-ROOT,data/levels/LVL-04-06.json,TC-LVL-001,Specified — sample fixture,levels.md §1-4
+bond,BOND-01,REQ-015,economy.md §3,GAME-PROGRESS-01,ProgressService,BOND-01,TC-PRG-003,Specified,economy.md §3
+bond,BOND-02,REQ-015,economy.md §3,GAME-PROGRESS-01,ProgressService,BOND-02,TC-PRG-003,Specified,economy.md §3
+bond,BOND-03,REQ-015,economy.md §3,GAME-PROGRESS-01,ProgressService,BOND-03,TC-PRG-003,Specified,economy.md §3
+bond,BOND-04,REQ-015,economy.md §3,GAME-PROGRESS-01,ProgressService,BOND-04,TC-PRG-003,Specified,economy.md §3
+bond,BOND-05,REQ-015,economy.md §3,GAME-PROGRESS-01,ProgressService,BOND-05,TC-PRG-003,Specified,economy.md §3
+bond,BOND-06,REQ-015,economy.md §3,GAME-PROGRESS-01,ProgressService,BOND-06,TC-PRG-003,Specified,economy.md §3
+bond,BOND-07,REQ-015,economy.md §3,GAME-PROGRESS-01,ProgressService,BOND-07,TC-PRG-003,Specified,economy.md §3
+bond,BOND-08,REQ-015,economy.md §3,GAME-PROGRESS-01,ProgressService,BOND-08,TC-PRG-003,Specified,economy.md §3
+bond,BOND-09,REQ-015,economy.md §3,GAME-PROGRESS-01,ProgressService,BOND-09,TC-PRG-003,Specified,economy.md §3
+bond,BOND-10,REQ-015,economy.md §3,GAME-PROGRESS-01,ProgressService,BOND-10,TC-PRG-003,Specified,economy.md §3
+bond,BOND-11,REQ-015,economy.md §3,GAME-PROGRESS-01,ProgressService,BOND-11,TC-PRG-003,Specified,economy.md §3
+bond,BOND-12,REQ-015,economy.md §3,GAME-PROGRESS-01,ProgressService,BOND-12,TC-PRG-003,Specified,economy.md §3
+bond,BOND-13,REQ-015,economy.md §3,GAME-PROGRESS-01,ProgressService,BOND-13,TC-PRG-003,Specified,economy.md §3
+bond,BOND-14,REQ-015,economy.md §3,GAME-PROGRESS-01,ProgressService,BOND-14,TC-PRG-003,Specified,economy.md §3
+bond,BOND-15,REQ-015,economy.md §3,GAME-PROGRESS-01,ProgressService,BOND-15,TC-PRG-003,Specified,economy.md §3
+analytics_event,ANL-001,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-001,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-002,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-002,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-003,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-003,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-004,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-004,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-005,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-005,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-006,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-006,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-007,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-007,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-008,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-008,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-009,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-009,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-010,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-010,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-011,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-011,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-012,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-012,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-013,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-013,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-014,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-014,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-015,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-015,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-016,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-016,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-017,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-017,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-018,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-018,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-019,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-019,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-020,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-020,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-021,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-021,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-022,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-022,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-023,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-023,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-024,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-024,TC-ANL-003,Specified,analytics-privacy.md §2
+analytics_event,ANL-025,REQ-029,analytics-privacy.md §2,GAME-ANALYTICS-01,AnalyticsRecorder / ConsentService,ANL-025,TC-ANL-003,Specified,analytics-privacy.md §2
+policy,POL-001,REQ-031,registers/policy-register.md,Release,Producer/legal review,POL-001,TC-REL-001,Recorded — verify at build,registers/policy-register.md
+policy,POL-002,REQ-031,registers/policy-register.md,Release,Producer/legal review,POL-002,TC-REL-001,Recorded — verify at build,registers/policy-register.md
+policy,POL-003,REQ-031,registers/policy-register.md,Release,Producer/legal review,POL-003,TC-REL-001,Recorded — verify at build,registers/policy-register.md
+policy,POL-004,REQ-031,registers/policy-register.md,Release,Producer/legal review,POL-004,TC-REL-001,Recorded — verify at build,registers/policy-register.md
+policy,POL-005,REQ-031,registers/policy-register.md,Release,Producer/legal review,POL-005,TC-REL-001,Recorded — verify at build,registers/policy-register.md
+policy,POL-006,REQ-031,registers/policy-register.md,Release,Producer/legal review,POL-006,TC-REL-001,Recorded — verify at build,registers/policy-register.md
+policy,POL-007,REQ-031,registers/policy-register.md,Release,Producer/legal review,POL-007,TC-REL-001,Recorded — verify at build,registers/policy-register.md
+policy,POL-008,REQ-031,registers/policy-register.md,Release,Producer/legal review,POL-008,TC-REL-001,Recorded — verify at build,registers/policy-register.md
+policy,POL-009,REQ-031,registers/policy-register.md,Release,Producer/legal review,POL-009,TC-REL-001,Recorded — verify at build,registers/policy-register.md
+policy,POL-010,REQ-031,registers/policy-register.md,Release,Producer/legal review,POL-010,TC-REL-001,Recorded — verify at build,registers/policy-register.md
+reward,DM-001,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-002,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-003,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-004,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-005,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-006,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-007,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-008,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-009,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-010,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-011,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-012,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-013,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-014,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-015,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-016,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-017,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-018,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-019,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-020,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-021,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+reward,DM-022,REQ-021,reward-map.md §2,GAME-VFX-01,VfxDirector / UIManager,ANM-VFX-001..005; SFX-UI-012,TC-ANI-007,Specified,reward-map.md §2
+ethics,ETH-001,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-002,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-003,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-004,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-005,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-006,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-007,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-008,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-009,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-010,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-011,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-012,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-013,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-014,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-015,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-016,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-017,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-018,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-019,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-020,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-021,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-022,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-023,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-024,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-025,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-026,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-027,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-028,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-029,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-030,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-031,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-032,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-033,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+ethics,ETH-034,REQ-030,ethics-audit.md,Ethics,All systems,EQ-01..EQ-21,TC-ETH-001,PASS at design — build re-audit HOLD,ethics-audit.md
+haptic,HAP-001,REQ-022,animation-audio.md §7,GAME-AUDIO-01,HapticService,HAP-001,TC-AUD-010,Specified,animation-audio.md §7
+haptic,HAP-002,REQ-022,animation-audio.md §7,GAME-AUDIO-01,HapticService,HAP-002,TC-AUD-010,Specified,animation-audio.md §7
+haptic,HAP-003,REQ-022,animation-audio.md §7,GAME-AUDIO-01,HapticService,HAP-003,TC-AUD-010,Specified,animation-audio.md §7
+haptic,HAP-004,REQ-022,animation-audio.md §7,GAME-AUDIO-01,HapticService,HAP-004,TC-AUD-010,Specified,animation-audio.md §7
+haptic,HAP-005,REQ-022,animation-audio.md §7,GAME-AUDIO-01,HapticService,HAP-005,TC-AUD-010,Specified,animation-audio.md §7
+haptic,HAP-006,REQ-022,animation-audio.md §7,GAME-AUDIO-01,HapticService,HAP-006,TC-AUD-010,Specified,animation-audio.md §7
+haptic,HAP-007,REQ-022,animation-audio.md §7,GAME-AUDIO-01,HapticService,HAP-007,TC-AUD-010,Specified,animation-audio.md §7
+asset,AST-LOGO-001,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-LOGO-001,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-ICON-001,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-ICON-001,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-SPLASH-001,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-SPLASH-001,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-MENU-001,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-MENU-001,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-CRED-001,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-CRED-001,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-UI-001,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-UI-001,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-UI-002,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-UI-002,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-UI-003,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-UI-003,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-UI-004,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-UI-004,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-UI-005,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-UI-005,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-UI-006,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-UI-006,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-UI-007,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-UI-007,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-UI-008,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-UI-008,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-UI-009,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-UI-009,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-UI-010,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-UI-010,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-UI-011,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-UI-011,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-UI-012,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-UI-012,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-ICON-002,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-ICON-002,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-WORLD-001,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-WORLD-001,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-WORLD-002,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-WORLD-002,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-WORLD-003,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-WORLD-003,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-WORLD-004,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-WORLD-004,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-WORLD-005,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-WORLD-005,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-CHAR-001,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-CHAR-001,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-CHAR-002,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-CHAR-002,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-CHAR-003,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-CHAR-003,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-CHAR-004,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-CHAR-004,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-CHAR-005,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-CHAR-005,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-CHAR-006,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-CHAR-006,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-OBJ-001,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-OBJ-001,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-OBJ-002,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-OBJ-002,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-OBJ-003,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-OBJ-003,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-OBJ-004,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-OBJ-004,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-OBJ-005,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-OBJ-005,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-OBJ-006,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-OBJ-006,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-OBJ-007,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-OBJ-007,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-OBJ-008,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-OBJ-008,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-OBJ-009,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-OBJ-009,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-OBJ-010,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-OBJ-010,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-OBJ-011,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-OBJ-011,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-OBJ-012,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-OBJ-012,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-OBJ-013,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-OBJ-013,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-OBJ-014,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-OBJ-014,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-VFX-001,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-VFX-001,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-VFX-002,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-VFX-002,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-VFX-003,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-VFX-003,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-VFX-004,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-VFX-004,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-VFX-005,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-VFX-005,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-VFX-006,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-VFX-006,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-VFX-007,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-VFX-007,TC-ART-001,Specified — not produced,data/asset-register.csv
+asset,AST-VFX-008,REQ-020,art-assets.md §5; asset-engine.md Batch 1,ArtPipeline,Presentation,AST-VFX-008,TC-ART-001,Specified — not produced,data/asset-register.csv
+font,AST-FONT-001,REQ-020,art-assets.md §5,ArtPipeline,LocalizationTable,AST-FONT-001,TC-A11Y-007,Source only — licence proof HOLD,release-legal.md §5.4
+font,AST-FONT-002,REQ-020,art-assets.md §5,ArtPipeline,LocalizationTable,AST-FONT-002,TC-A11Y-007,Source only — licence proof HOLD,release-legal.md §5.4
+animation,ANM-UI-001,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-001,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-002,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-002,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-003,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-003,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-004,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-004,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-005,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-005,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-006,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-006,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-007,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-007,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-008,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-008,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-009,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-009,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-013,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-013,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-010,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-010,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-011,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-011,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-012,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-012,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-014,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-014,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-015,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-015,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-016,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-016,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-018,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-018,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-020,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-020,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-021,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-021,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-026,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-026,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-027,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-027,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-029,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-029,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-030,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-030,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-031,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-031,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-032,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-032,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-033,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-033,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-034,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-034,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-035,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-035,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-036,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-036,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-037,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-037,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-038,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-038,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-040,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-040,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-041,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-041,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-042,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-042,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-043,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-043,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-045,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-045,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-017,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-017,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-023,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-023,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-025,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-025,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-028,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-028,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-UI-039,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-UI-039,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-MAP-001,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-MAP-001,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-MAP-002,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-MAP-002,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-MAP-003,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-MAP-003,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-MAP-004,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-MAP-004,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-MAP-005,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-MAP-005,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-MAP-006,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-MAP-006,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-GP-001,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-GP-001,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-GP-002,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-GP-002,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-GP-003,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-GP-003,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-GP-004,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-GP-004,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-GP-005,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-GP-005,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-GP-006,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-GP-006,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-GP-007,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-GP-007,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-GP-008,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-GP-008,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-GP-009,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-GP-009,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-GP-010,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-GP-010,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-GP-011,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-GP-011,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-GP-012,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-GP-012,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-GP-013,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-GP-013,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-GP-014,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-GP-014,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-GP-015,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-GP-015,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-GP-016,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-GP-016,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-001,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-001,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-002,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-002,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-003,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-003,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-004,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-004,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-005,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-005,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-006,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-006,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-007,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-007,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-008,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-008,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-009,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-009,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-010,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-010,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-011,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-011,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-012,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-012,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-013,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-013,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-014,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-014,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-015,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-015,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-016,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-016,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-017,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-017,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-018,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-018,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-019,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-019,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-020,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-020,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-021,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-021,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-022,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-022,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-023,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-023,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-024,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-024,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-025,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-025,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-026,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-026,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-027,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-027,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-028,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-028,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-029,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-029,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-030,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-030,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-031,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-031,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-032,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-032,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-033,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-033,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-034,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-034,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-035,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-035,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-036,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-036,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-037,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-037,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-038,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-038,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-039,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-039,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-040,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-040,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-041,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-041,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-CH-042,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-CH-042,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-001,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-001,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-002,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-002,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-003,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-003,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-004,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-004,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-005,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-005,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-006,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-006,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-007,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-007,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-008,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-008,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-009,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-009,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-010,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-010,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-011,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-011,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-012,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-012,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-013,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-013,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-014,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-014,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-015,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-015,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-016,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-016,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-017,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-017,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-018,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-018,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-019,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-019,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-AMB-020,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-AMB-020,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-TUT-001,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-TUT-001,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-TUT-002,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-TUT-002,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-TUT-003,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-TUT-003,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-TUT-004,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-TUT-004,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-VFX-001,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-VFX-001,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-VFX-002,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-VFX-002,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-VFX-003,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-VFX-003,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-VFX-004,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-VFX-004,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-VFX-005,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-VFX-005,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-WORLD-001,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-WORLD-001,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-WORLD-002,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-WORLD-002,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-WORLD-003,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-WORLD-003,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-WORLD-004,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-WORLD-004,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-WORLD-005,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-WORLD-005,TC-ANI-001,Specified — not produced,animation-audio.md §2
+animation,ANM-WORLD-006,REQ-021,animation-audio.md §2; asset-engine.md Batch 2,GAME-ANIM / GAME-VFX-01,Animator / VfxDirector,ANM-WORLD-006,TC-ANI-001,Specified — not produced,animation-audio.md §2
+audio_sfx,SFX-CH-001,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-001,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-002,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-002,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-003,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-003,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-004,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-004,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-005,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-005,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-006,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-006,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-007,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-007,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-008,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-008,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-009,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-009,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-010,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-010,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-011,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-011,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-012,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-012,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-013,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-013,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-014,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-014,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-015,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-015,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-016,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-016,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-017,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-017,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-018,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-018,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-019,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-019,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-020,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-020,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-021,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-021,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-022,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-022,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-023,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-023,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-024,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-024,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-025,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-025,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-026,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-026,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-027,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-027,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-028,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-028,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-029,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-029,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-030,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-030,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-CH-031,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-CH-031,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-001,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-001,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-002,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-002,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-003,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-003,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-004,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-004,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-005,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-005,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-006,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-006,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-007,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-007,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-008,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-008,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-009,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-009,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-010,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-010,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-011,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-011,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-012,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-012,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-013,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-013,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-014,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-014,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-015,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-015,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-016,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-016,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-017,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-017,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-018,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-018,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-019,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-019,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-020,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-020,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-021,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-021,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-022,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-022,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-023,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-023,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-024,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-024,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-025,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-025,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-026,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-026,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-027,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-027,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-028,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-028,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-029,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-029,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-030,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-030,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-031,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-031,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-032,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-032,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-033,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-033,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-034,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-034,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-035,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-035,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-036,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-036,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-GP-037,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-GP-037,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-UI-001,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-UI-001,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-UI-002,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-UI-002,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-UI-003,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-UI-003,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-UI-004,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-UI-004,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-UI-005,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-UI-005,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-UI-006,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-UI-006,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-UI-007,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-UI-007,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-UI-008,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-UI-008,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-UI-009,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-UI-009,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-UI-010,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-UI-010,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-UI-011,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-UI-011,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-UI-012,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-UI-012,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-UI-013,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-UI-013,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-UI-014,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-UI-014,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-UI-015,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-UI-015,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-WIN-001,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-WIN-001,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-WIN-002,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-WIN-002,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-WIN-003,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-WIN-003,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-MILE-001,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-MILE-001,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-MILE-002,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-MILE-002,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-MILE-003,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-MILE-003,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-MILE-004,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-MILE-004,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_sfx,SFX-STORY-001,REQ-022,animation-audio.md §5; asset-engine.md Batch 3,GAME-AUDIO-01,AudioManager,SFX-STORY-001,TC-AUD-001,Specified — not produced,animation-audio.md §5
+audio_music,MUS-001,REQ-022,animation-audio.md §6; asset-engine.md Batch 4,GAME-AUDIO-01,AudioManager,MUS-001,TC-AUD-004,Specified — not produced,animation-audio.md §6
+audio_music,MUS-002,REQ-022,animation-audio.md §6; asset-engine.md Batch 4,GAME-AUDIO-01,AudioManager,MUS-002,TC-AUD-004,Specified — not produced,animation-audio.md §6
+audio_music,MUS-003,REQ-022,animation-audio.md §6; asset-engine.md Batch 4,GAME-AUDIO-01,AudioManager,MUS-003,TC-AUD-004,Specified — not produced,animation-audio.md §6
+audio_music,MUS-004,REQ-022,animation-audio.md §6; asset-engine.md Batch 4,GAME-AUDIO-01,AudioManager,MUS-004,TC-AUD-004,Specified — not produced,animation-audio.md §6
+audio_music,MUS-005,REQ-022,animation-audio.md §6; asset-engine.md Batch 4,GAME-AUDIO-01,AudioManager,MUS-005,TC-AUD-004,Specified — not produced,animation-audio.md §6
+audio_music,MUS-006,REQ-022,animation-audio.md §6; asset-engine.md Batch 4,GAME-AUDIO-01,AudioManager,MUS-006,TC-AUD-004,Specified — not produced,animation-audio.md §6
+audio_music,MUS-007,REQ-022,animation-audio.md §6; asset-engine.md Batch 4,GAME-AUDIO-01,AudioManager,MUS-007,TC-AUD-004,Specified — not produced,animation-audio.md §6
+audio_music,MUS-008,REQ-022,animation-audio.md §6; asset-engine.md Batch 4,GAME-AUDIO-01,AudioManager,MUS-008,TC-AUD-004,Specified — not produced,animation-audio.md §6
+store_asset,STORE-001,REQ-031,release-legal.md §3; asset-engine.md Batch 5,Release,StorePipeline,STORE-001,TC-REL-002,Specified — not produced,release-legal.md §3
+store_asset,STORE-002,REQ-031,release-legal.md §3; asset-engine.md Batch 5,Release,StorePipeline,STORE-002,TC-REL-002,Specified — not produced,release-legal.md §3
+store_asset,STORE-003,REQ-031,release-legal.md §3; asset-engine.md Batch 5,Release,StorePipeline,STORE-003,TC-REL-002,Specified — not produced,release-legal.md §3
+store_asset,STORE-004,REQ-031,release-legal.md §3; asset-engine.md Batch 5,Release,StorePipeline,STORE-004,TC-REL-002,Specified — not produced,release-legal.md §3
+store_asset,STORE-005,REQ-031,release-legal.md §3; asset-engine.md Batch 5,Release,StorePipeline,STORE-005,TC-REL-002,Specified — not produced,release-legal.md §3
+store_asset,STORE-006,REQ-031,release-legal.md §3; asset-engine.md Batch 5,Release,StorePipeline,STORE-006,TC-REL-002,Specified — not produced,release-legal.md §3
+store_asset,STORE-007,REQ-031,release-legal.md §3; asset-engine.md Batch 5,Release,StorePipeline,STORE-007,TC-REL-002,Specified — not produced,release-legal.md §3
+store_asset,STORE-008,REQ-031,release-legal.md §3; asset-engine.md Batch 5,Release,StorePipeline,STORE-008,TC-REL-002,Specified — not produced,release-legal.md §3

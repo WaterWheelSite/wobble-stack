@@ -1,0 +1,111 @@
+# Analytics and Privacy — Wobble Stack
+
+Owner module: `modules/analytics-and-privacy.md`. Consent UI lives in `screens-and-ui.md` (`SCR-CONSENT-01`), platform/policy and legal disclosures in `release-legal.md`, technical wrapper in `technical-plan.md` §2. Analytics are **active but optional, off by default and consent-gated** (`REQ-029`). No ads, IAP, notifications or accounts exist (`DEC-006`), so ad/purchase funnels are `N/A`.
+
+## 1. Principles and privacy
+
+- Collect only what answers a stated design question: whether the balance rules are clear, whether difficulty stays fair, whether the assist/hint system works and whether the game stays technically healthy. No personal data, precise location, contacts, camera, microphone, photos, advertising ID, device serial or free-text personal content.
+- **Default off:** before an affirmative opt-in choice, the analytics wrapper is a no-op; no event is queued, sent or enriched. Declining stores the choice locally only and changes nothing in play. Withdrawal from Settings sets consent off and clears the queue immediately.
+- **Pseudonymous IDs only:** a random locally generated `install_id` (UUID v4) and per-run `session_id` (random UUID v4) may be attached only after opt-in; they are not device identifiers, are not linked to an account (none exists) and are reset by clearing app data/reinstall. No event contains names, email, exact age/birthdate, precise time, IP-derived location (the provider may receive IP in transit; retention/processing terms are reviewed with legal — `OQ-009`) or free text.
+- **Offline queue:** events queue locally with cap **200**; when full, oldest is dropped; dedupe key prevents duplicates on retry; flush retries with backoff and never blocks the game; provider failure or unavailable service is silent and non-fatal. No consent → no queue and no network calls.
+- **Purpose limitation:** events are used only for game-design and technical-health decisions. Never sold/shared for advertising or personalisation; no behavioural advertising; no ad personalisation consent needed because no ads exist. Children/minors: minimal data, default off, no tracking; if policy/legal determines the product is child-directed, analytics remain off unless parental consent via approved mechanism (legal review `OQ-009`).
+- **Warning-sign rule:** if a metric shows frustration, confusion, unfairness or compulsion, **fix the design**. Never add pressure, grind, ads, notifications or paywalls to compensate.
+- **No guaranteed claims:** KPI targets below are internal `ASM` validation thresholds, not promises of retention, revenue or addiction.
+
+## 2. Event schema
+
+All events use **snake_case**, version **1**, stable IDs `ANL-001..ANL-025`, and are gated by the **Analytics** consent category (only category; no Ads/Purchases categories exist). Parameter types: `str`, `int`, `bool`, `enum`; `session_id`/`install_id` are pseudonymous UUIDs added by the wrapper, never taken from device APIs. Events are batched and sent only after opt-in; local no-op otherwise.
+
+| Event ID | Event name | Version | When fired | Parameters (name: type, required/optional) | Consent category | Offline allowed? | Dedupe key | Purpose / decision |
+|---|---|---|---|---|---|---|---|---|
+| `ANL-001` | `app_open` | 1 | App becomes interactive after Boot (only if consent is on). | `app_version:str`, `platform:enum(android,ios,windows)`, `is_new_session:bool` | Analytics | Yes | `app_open:{session_id}` | Session baseline, launch health. |
+| `ANL-002` | `first_open` | 1 | First launch in which consent is on; fired once per install. | `app_version:str`, `platform:enum`, `days_since_install_bucket:enum(0,1-7,8-30,31+)` | Analytics | Yes | `first_open:{install_id}` | Onboarding cohort entry without precise dates. |
+| `ANL-003` | `tutorial_step` | 1 | Tutorial prompt shown/advanced/skipped. | `step_id:str`, `level_id:str`, `step_index:int`, `skipped:bool`, `assist_on:bool` | Analytics | Yes | `tutorial_step:{session_id}:{step_id}:{step_index}` | Find confusing tutorial steps; adjust copy/level, never pressure. |
+| `ANL-004` | `tutorial_complete` | 1 | First-10 tutorial sequence completes (or all tutorials skipped). | `session_id` implicit, `levels_touched:int`, `skipped_all:bool` | Analytics | Yes | `tutorial_complete:{install_id}` | Onboarding completion rate; tutorial drop-off. |
+| `ANL-005` | `level_start` | 1 | Level becomes playable after Pre-Level confirm/Retry? (entry only; Retry does not re-fire; Replay does). | `level_id:str`, `attempt_index:int`, `assist_on:bool`, `bond:{walker:0-3}` (string "grandpa:2,huff:1" or small map), `replay:bool` | Analytics | Yes | `level_start:{session_id}:{level_id}:{attempt_index}` | Level funnel baseline, assist/bond context. |
+| `ANL-006` | `level_win` | 1 | Result summary opens after hold completes (once per attempt). | `level_id:str`, `attempt_index:int`, `stars:int(1-3)`, `pins:int(0-3)`, `centered:bool`, `hold_peak_st:float`, `hints_used:int`, `undos_used:int`, `resets_used:int`, `time_s:int`, `assist_on:bool`, `first_completion:bool` | Analytics | Yes | `level_win:{session_id}:{level_id}:{attempt_index}` | Difficulty/fairness; star/centered comprehension; hint/assist effectiveness. |
+| `ANL-007` | `level_fail` | 1 | Tip-Out triggers (once per failed attempt). | `level_id:str`, `attempt_index:int`, `t_peak_st:float`, `fail_streak:int`, `assist_on:bool`, `mood_at_fail:enum(calm,worried,frightened)`, `min_distance_st:float?` | Analytics | Yes | `level_fail:{session_id}:{level_id}:{attempt_index}` | Identify unfair/frustrating levels; tune data, never upsell help. |
+| `ANL-008` | `level_quit` | 1 | Player confirms Leave Level from Pause/Quit (not app background). | `level_id:str`, `attempt_index:int`, `time_in_level_s:int`, `fails_this_attempt:int` | Analytics | Yes | `level_quit:{session_id}:{level_id}:{attempt_index}` | Abandon points; fix level/tutorial. |
+| `ANL-009` | `hint_used` | 1 | Player opens a hint tier. | `level_id:str`, `tier:enum(read,next,show_me)`, `assist_on:bool`, `hints_this_attempt:int` | Analytics | Yes | `hint_used:{session_id}:{level_id}:{attempt_index}:{tier}:{hints_this_attempt}` | Hint reliance vs discovery; improve teaching if high. |
+| `ANL-010` | `undo_used` | 1 | Undo accepted in play. | `level_id:str`, `action_kind:enum(place,pickup,rope,spring,platform,interact)`, `undo_index:int` | Analytics | Yes | `undo_used:{session_id}:{level_id}:{attempt_index}:{undo_index}` | Friction signal (imprecise placement or fear of mistakes). |
+| `ANL-011` | `reset_used` | 1 | Reset confirmed from Pause. | `level_id:str`, `attempt_index:int`, `time_in_level_s:int` | Analytics | Yes | `reset_used:{session_id}:{level_id}:{attempt_index}:{reset_index}` | Rework loop friction; check hints/undo clarity. |
+| `ANL-012` | `walker_event` | 1 | Authored event occurrence finishes (after `duration_ms`). | `level_id:str`, `walker_id:str`, `event_kind:enum(step,stumble,sneeze,roll,run,bank,gust,long_step)`, `band_peak:enum(safe,warning,danger,critical)`, `mood_before:enum`, `forecast_shown:bool`, `spring_damped:bool` | Analytics | Yes | `walker_event:{session_id}:{level_id}:{occurrence_index}` | Verify forecast readability, event fairness, spring use; never random punishment. |
+| `ANL-013` | `pin_collected` | 1 | Hearth Pin collected in a run. | `level_id:str`, `pin_slot:int(1-3)`, `height_step:enum(0,2)`, `pins_in_run:int(1-3)` | Analytics | Yes | `pin_collected:{session_id}:{level_id}:{attempt_index}:{pin_slot}` | Pin reachability/exploration; tune placement. |
+| `ANL-014` | `mood_changed` | 1 | Walker Mood transition (Calm↔Worried↔Frightened) during a run. | `level_id:str`, `walker_id:str`, `from:enum`, `to:enum`, `sim_time_ms:int`, `band:enum` | Analytics | Yes | `mood_changed:{session_id}:{level_id}:{attempt_index}:{mood_index}` | Check whether Frightened feels punitive (high share → retune). |
+| `ANL-015` | `gentle_assist_changed` | 1 | Gentle Assist toggled on/off from Pre-Level, Settings or Fail offer. | `from:bool`, `to:bool`, `source:enum(prelevel,settings,fail_offer)` | Analytics | Yes | `gentle_assist_changed:{session_id}:{change_index}` | Accessibility take-up; if high on normal levels, improve base clarity. |
+| `ANL-016` | `story_beat_seen` | 1 | Story beat displayed to end (not skipped); not fired on Walker Log replay. | `beat_id:str`, `chapter:str`, `replay:bool(false)` | Analytics | Yes | `story_beat_seen:{install_id}:{beat_id}` | Pacing/read-through; tune beat length/placement, never add FOMO. |
+| `ANL-017` | `story_skipped` | 1 | Story beat skipped. | `beat_id:str`, `chapter:str`, `time_in_beat_ms:int` | Analytics | Yes | `story_skipped:{session_id}:{beat_id}:{view_index}` | Skip rate by beat; shorten/relocate heavy beats. |
+| `ANL-018` | `chapter_complete` | 1 | Chapter finale win summary opens. | `chapter_id:str`, `levels_in_chapter:int`, `pins_in_chapter:int(0-18)`, `stars_in_chapter:int(0-18)` | Analytics | Yes | `chapter_complete:{install_id}:{chapter_id}` | Chapter funnel/closure; check difficulty and pacing. |
+| `ANL-019` | `bond_earned` | 1 | Bond milestone granted (first completion only). | `walker_id:str`, `bond_level:int(1-3)`, `level_id:str` | Analytics | Yes | `bond_earned:{install_id}:{walker_id}:{bond_level}` | Relationship progression pacing; verify bonds grant correctly. |
+| `ANL-020` | `setting_changed` | 1 | A setting is changed by player. | `setting:enum(master_volume,music_volume,sfx_volume,haptics,reduced_motion,high_contrast,palette,text_scale,captions,weight_view,gentle_assist,hold_actions)`, `value_bucket:str` (bucketed enum, e.g. low/med/high; no raw value for text), `source:enum(settings,prelevel,pause,fail_offer)` | Analytics | Yes | `setting_changed:{session_id}:{setting}:{change_index}` | Accessibility usage; verify default discoverability. |
+| `ANL-021` | `consent_changed` | 1 | Player opts **in** to analytics in `SCR-CONSENT-01` (first launch or Settings). Decline/withdrawal is stored locally only and fires no network event. | `consent:bool(true)`, `source:enum(first_launch,settings)` | Consent | Yes (queued only because consent is now true) | `consent_changed:{install_id}:{source}:{change_index}` | Consent audit; withdrawal is local and clears queue. |
+| `ANL-022` | `session_start` | 1 | First interactive screen after app_open (only with consent). | `app_version:str`, `platform:enum` | Analytics | Yes | `session_start:{session_id}` | Session start; `session_end` pairing. |
+| `ANL-023` | `session_end` | 1 | App backgrounded/quit, or session timed out (after consent). | `duration_s_bucket:enum(<2m,2-5m,5-10m,10-20m,20-40m,40m+)`, `levels_completed:int`, `reason:enum(level_complete,session_goal,user_quit,app_backgrounded,error)` | Analytics | Yes | `session_end:{session_id}` | Session length/stopping; detect unhealthy compulsion (very long sessions with high fails → tune). |
+| `ANL-024` | `error_logged` | 1 | Sanitized runtime error or handled failure. | `error_code:str(enum, no paths)`, `screen_or_system:str`, `recoverable:bool`, `app_version:str` | Analytics | Yes | `error_logged:{session_id}:{error_code}:{count_bucket}` | Technical health and crash-free sessions. |
+| `ANL-025` | `save_failure` | 1 | Save/load/migration failure observed by SaveService. | `operation:enum(save,load,migrate)`, `reason:enum(storage_full,io_error,corrupt_main,corrupt_backup,newer_version,unknown)`, `recovered_backup:bool` | Analytics | Yes | `save_failure:{session_id}:{operation}:{reason}:{count_bucket}` | Protect player progress; storage/corruption health. |
+
+**Not tracked / N/A:** ad impressions/clicks/revenue, purchases, IAP, notification opens, precise install timestamps, advertising ID, contacts, location, microphone/camera, health data, free text, account identifiers, device model/serial, battery/telemetry outside bucketed performance metrics. No `daily_reward`, `streak`, `purchase_*`, `ad_*` events exist.
+
+## 3. Funnels, KPIs and decision rules
+
+KPI targets are internal `ASM` validation bands (validate with prototype/vertical slice and consented launch telemetry); they are not forecasts, promises or guaranteed outcomes. A small sample never proves statistical confidence; report limitations.
+
+| KPI | Formula | Segment / window | Target / healthy range (`ASM`) | Warning sign and design action | Owner / cadence |
+|---|---|---|---|---|---|
+| Onboarding completion | `tutorial_complete` ÷ `first_open` | New consented installs, first 7 days | ≥85% | <75% → simplify copy/level, re-test with 5 players; never add pressure. | Designer/analyst; weekly in soft launch |
+| First-win conversion | First `level_win` ÷ `tutorial_complete` | New installs, first session | ≥90% | <80% → inspect `tutorial_step`, `level_fail`, `level_quit` on LVL-01-01/02; adjust tutorial/keys. | Designer; weekly |
+| Early first-try success | 1st-attempt `level_win` ÷ `level_start` for LVL-01-01..01-06 | Consented sessions | 88–96% (tutorial/easy), 80–90% medium per `levels.md` §2 | <75% on LVL-01-01/03 → rule clarity/imprecision fix; do not sell hints. | Designer; per build |
+| Mid/late first-try success | Same for CH-02..CH-04 | Consented sessions | 50–74% by tier; expert 45–60% with assist/hints | Persistently <35% or >85% on a level → retune `T_safe`/events/tutorial; check `walker_event` peaks and fail streaks. | Designer; per build |
+| Hint usage rate | `level_start` attempts with ≥1 `hint_used` ÷ attempts | By level/tier | 10–35% early; ≤50% hard; ≤60% expert | >60% on non-expert level → unclear rule or too-hard layout; improve teaching first. | Designer; weekly |
+| Hint tier mix | `hint_used` by tier ÷ total hints | By tier | Read 30–50%, Next 30–45%, Show me ≤30% | Show me >45% → next-step hints unclear; improve Tier 2 wording. | Designer; weekly |
+| Assist take-up | `gentle_assist_changed(to=true)` ÷ `level_start` | By level/tier | 5–20% early, 10–30% hard/expert | >35% on tutorial/easy → base controls/readability need work; do not stigmatise or remove assist. | Designer/accessibility; weekly |
+| Fail-streak abandon | Sessions with ≥3 consecutive fails ending in `level_quit` or `session_end` without win ÷ attempts with ≥3 fails | By level | <15% overall | >25% on a level → fairness review; tune data, verify truthful near-miss, lower friction. | Designer; per build |
+| Mood escalation rate | Attempts with ≥1 `mood_changed` to Frightened ÷ attempts | By Walker/level | ≤15% early; ≤25% hard/expert | >30% → mood modifiers too punitive; tune DEC-009 via Decision Log and retest. | Designer; vertical slice |
+| Story skip rate | `story_skipped` ÷ (`story_beat_seen` + `story_skipped`) | By beat/chapter | ≤30% overall; ≤40% any single beat | >45% on a beat → shorten/relocate/rewrite; skips are legitimate player choice. | Narrative designer; weekly |
+| Session length | Median and p90 of `session_end.duration_s_bucket` (and raw duration local) | Consented sessions | Median 10–20 min; p90 ≤ 40 min | p90 >45 min with high resets/fails or late-night play → check healthy-engagement signals; never add pressure. | Producer/analyst; monthly |
+| Session stopping | Share of sessions ending in `level_complete`/`session_goal`/`app_backgrounded`/`user_quit` that follow a Win summary or Map (no mid-tutorial quit) | Consented sessions | ≥80% clean stops | <65% clean stops or high tutorial quit → improve stopping points/clarity. | Designer; weekly |
+| Return engagement (D1/D7) | Sessions on day+1 / day+7 after `first_open` ÷ consented installs with enough elapsed time | Consented cohort | Internal healthy band D1 25–40%, D7 10–20% (`ASM`, validate; no guarantee) | Low return is **not** fixed with streaks/notifications/ads; inspect clarity/enjoyment and Thank You Test; accept a finite premium game may have low D7. | Producer; weekly in soft launch |
+| Level funnel completion | `level_win` distinct players ÷ `level_start` distinct players per level | Launch full game | ≥85% early; ≥65% late; overall ≥80% | Drop >20% at one level → inspect fails/hints/quit, playtest that level. | Designer; weekly |
+| Crash-free sessions | Sessions without `error_logged` fatal crash ÷ all sessions (platform crash telemetry) | All players, build | ≥99.5% | <99% → block release/hotfix P0. | Lead programmer; per build |
+| Save failure rate | `save_failure` events ÷ sessions | All consented | <0.5%, zero unrecovered data loss | Any corruption → P0 review; fix save tests; never blame player. | Lead programmer; per build |
+| Performance health | Consented bucketed FPS (e.g., <30 fps share), cold start, level load | Per platform/device tier | <30 FPS share <5%; cold start p95 ≤5 s; level load p95 ≤1.5 s low-end | Exceed → trim VFX/pools/layers; update budgets via DEC. | Lead programmer; per build |
+| Store sentiment | Rating average and review themes (bugs, ads, unfairness, greed) | Public store | No significant "unfair/greedy/shame" theme; rating trending ≥4.0 internal (`ASM`) | Negative themes → fix root cause; respond within 3 business days; never fake reviews. | Producer; weekly post-launch |
+| Thank You Test (qualitative) | % playtest participants answering "glad tomorrow you played" yes + reasons | Playtest rounds | ≥80% yes; median enjoyment/fairness ≥4/5 per Gate 4 | <80% → design revision before content scale. | QA/designer; rounds 1–2 |
+
+**Decision rules table**
+
+| KPI | Warning threshold (`ASM`) | Likely cause | Design action (never pressure/ads) | Owner | Review cadence |
+|---|---|---|---|---|---|
+| Tutorial completion | <75% | Confusing prompt/controls | Rewrite prompt, test with 5 new players, simplify LVL-01-01; no timers/pressure. | Designer | Weekly / per build |
+| LVL-01-03 or 02-01 fails | First-try <60% on these samples | Leverage or forecast unclear | Improve Weight View/forecast cue, retune T_safe, add safe demo; revalidate sample JSON. | Designer | Per build |
+| Hint usage | >60% on non-expert level | Rule not discovered | Re-teach in level/tutor; tune layout; never sell hints. | Designer | Weekly |
+| Assist take-up | >35% early | Base difficulty/readability | Improve default clarity; keep assist free and neutral. | Accessibility reviewer | Weekly |
+| Fail-streak abandon | >25% on a level | Unfair layout or long setup | Shorten setup, add relief, check near-miss truthfulness; retest. | Designer | Per build |
+| Story skip | >45% on a beat | Beat too long/misplaced | Shorten to 2 short lines, move after payoff; no cliffhanger traps. | Narrative designer | Weekly |
+| Crash-free | <99% | Engineering defect | Block release/hotfix P0; root-cause; add regression test. | Lead programmer | Per build |
+| Session p90 | >45 min with high fails | Compulsion/frustration loop | Tune levels/assist; add clearer stopping cue; never add retention pressure. | Producer | Monthly |
+| Thank You Test | <80% yes | Experience not landing | Design revision before scale; revisit core loop/characters. | Designer/producer | Per playtest round |
+
+## 4. Technical health
+
+- Track `error_logged`, `save_failure`, crash-free sessions, ANR (Android; verify platform definition/limits, `POL`), cold start, level load, FPS buckets, memory warnings, audio/asset load misses (sanitized codes only). A lightweight local `DiagnosticsLog` keeps sanitized rolling lines (max 200, no paths/PII/tokens) for QA/support; never uploaded without consent.
+- **Log sanitization:** error codes from an enum (`ERR-SAVE-002`, `ERR-LEVEL-001`, `ERR-SIM-002`, `ERR-AUDIO-001`, `ERR-UI-001`); no exception stack/file path sent in analytics; support can request a user-initiated diagnostic export later (not in launch scope).
+- **Queue and provider failure:** cap 200, drop oldest; dedupe key; retry backoff; provider outage never blocks or slows gameplay; `NullAnalyticsAdapter` used when consent off or tests; `RecordingAnalyticsAdapter` in tests. Provider chosen at implementation (`OQ-009`), not named here; contract is vendor-neutral.
+
+## 5. Experimentation and safeguards
+
+- **Local feature flags only:** `analytics_enabled` (consent-gated), `tutorial_enabled`, `gentle_assist_default`, `hint_search_budget`, `diagnostics_verbose`; no remote experimentation service in launch scope. If remote flags are added later, they require a new technical/policy review, safe defaults when offline, and no deceptive/manipulative tests.
+- **Any A/B test must state:** hypothesis, primary metric, guardrail metrics (enjoyment/fairness, fail-streak abandon, crash-free, skip rate, accessibility flags), sample size and duration, ethical guardrails (no hidden cost/urgency/guilt, no pay-to-win, equal access for control and variant, consent respected), and rollback rule. Results recorded in Decision Log. Allowed tests: presentation, tutorial wording/order, hint wording, reward pacing within ethics rules. Forbidden: manipulative pressure, hidden costs, pay-to-win, dark patterns, withholding accessibility.
+- **Not run:** no analytics experiments until prototype/vertical-slice evidence exists; none run on children/minors without legal review; no advertising experiments.
+
+## 6. Acceptance criteria
+- [x] Event schema covers required tracking with version, parameters, consent category, offline rule, dedupe key and purpose (§2; `ANL-001..025`; ad/purchase/N/A noted).
+- [x] No event fires before required consent; reject equals accept; withdrawal works — design; in-engine recorder tests HOLD (`TC-ANL-001..006`).
+- [x] Events are `snake_case`, versioned and routed through an abstract wrapper (§2, §4; `technical-plan.md` §2).
+- [x] Funnels and KPIs have formulas, targets marked `ASM`, and decision rules (§3).
+- [x] Technical health events and log sanitization are specified (§4).
+- [x] Experiments have guardrails and rollback; no manipulative tests (§5).
+- [x] Warning-sign rule explicit: fix the design, never pressure/ads (§1, §3).
+- [ ] Provider selection, privacy-policy/legal review, and actual event QA on the build — **HOLD** (`OQ-009`, `TC-ANL-001..006`; no build/provider yet).
+
+**Compliance note:** Follows `modules/analytics-and-privacy.md` and `references/ethics.md` rules 12, 14, 15. Analytics are optional, minimal, pseudonymous, never sold, never used for advertising, and never required for play. No retention/revenue/addiction outcomes are promised; targets are internal validation bands only.
